@@ -20,7 +20,7 @@ Eu construo ferramentas. Sites, questionários, análises, mapas interativos. Ca
 
 ## Acervo
 
-**Isto é um acervo, não um mural do que estou fazendo esta semana.** São projetos construídos entre 2025 e 2026; cada um traz a data do último trabalho. A maioria continua no ar porque continua servindo — não porque esteja em desenvolvimento ativo. As exceções são *O nome que chegou tarde*, *Ninguém nasce sem palavras* e *Mapeamento de Perspectiva*, escritos agora e em manutenção. Meu trabalho remunerado é outro e fica fora daqui.
+**Isto é um acervo, não um mural do que estou fazendo esta semana.** São projetos construídos entre 2025 e 2026; cada um traz a data do último trabalho. A maioria continua no ar porque continua servindo — não porque esteja em desenvolvimento ativo. As exceções são *O nome que chegou tarde*, *Ninguém nasce sem palavras* e *Mapeamento de Perspectiva*, escritos agora e em manutenção. Meu trabalho remunerado fica fora deste acervo — com uma exceção que cabe aqui pela lógica: ajudo **[autores independentes a publicar seus livros](https://lucasdoreac.github.io/editorial/)** na Amazon, porque tirar a obra de quem não tem editora da gaveta e colocá-la no mundo é a mesma briga por acesso.
 
 ### 🩸 Raça, religião e pânico moral
 
@@ -109,7 +109,7 @@ Minhas ferramentas existem para **aumentar autonomia**, não para cortar quadro.
 
 ## Contato
 
-Aberto a conversa com quem é **trabalhador** e quer entender o que a IA está fazendo com o seu ofício; quem **empreende** e quer modernizar sem demitir; quem está no **serviço público** e precisa de soberania tecnológica; e quem tem **experiência** e quer me dar conselho honesto.
+Aberto a conversa com quem é **trabalhador** e quer entender o que a IA está fazendo com o seu ofício; quem **empreende** e quer modernizar sem demitir; quem está no **serviço público** e precisa de soberania tecnológica; quem **escreveu um livro** e quer publicá-lo com acabamento profissional ([como faço isso](https://lucasdoreac.github.io/editorial/)); e quem tem **experiência** e quer me dar conselho honesto.
 
 Abra uma [issue](https://github.com/Lucasdoreac/Lucasdoreac/issues) ou me chame no LinkedIn.
 
