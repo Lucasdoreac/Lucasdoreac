@@ -118,7 +118,7 @@ flowchart LR
   G --> T[(Trilha de auditoria)]
 ```
 
-**[LUDOC Academy](https://lucasdoreac.github.io/sober/)** — newsletter diária com a pesquisa do estado da arte em agentes de IA, com fontes datadas, e o que aprendemos construindo. A LUDOC de antes (orquestrador, acima) foi encerrada; a Academy é o que ficou dela: estudo público.
+**LUDOC Academy** *(em breve)* — newsletter diária com a pesquisa do estado da arte em agentes de IA, com fontes datadas, e o que aprendemos construindo. A LUDOC de antes (orquestrador, acima) foi encerrada; a Academy é o que ficou dela: estudo público.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg">
