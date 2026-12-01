@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="180" viewBox="0 0 860 180" role="img" aria-label="Lucas Dórea Cardoso">
+  <style>
+    .fundo { fill: #f6f8fa; }
+    .titulo { font: 600 34px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #1f2328; }
+    .sub { font: 400 18px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #57606a; }
+    .cursor { fill: #0969da; animation: pisca 1.1s steps(1) infinite; }
+    .linha { opacity: 0; animation: entra 0.6s ease-out forwards; }
+    .l2 { animation-delay: 0.7s; }
+    .l3 { animation-delay: 1.4s; }
+    @keyframes entra { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+    @keyframes pisca { 50% { opacity: 0; } }
+  </style>
+  <rect class="fundo" width="860" height="180" rx="10"/>
+  <text class="titulo linha" x="36" y="70">Lucas Dórea Cardoso</text>
+  <text class="sub linha l2" x="36" y="110">$ proletário da tecnologia</text>
+  <text class="sub linha l3" x="36" y="140">escrevo código para tornar visível o que a sociedade aprendeu a não enxergar</text>
+  <rect class="cursor" x="36" y="122" width="10" height="18"/>
+</svg>
