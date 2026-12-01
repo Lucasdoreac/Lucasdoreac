@@ -1,5 +1,10 @@
 # Lucas Dórea Cardoso · `eludoc`
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Lucas Dórea Cardoso: proletário da tecnologia. Escrevo código para tornar visível o que a sociedade aprendeu a não enxergar." src="assets/header-light.svg">
+</picture>
+
 **Proletário da tecnologia.** Escrevo código para tornar visível o que a sociedade aprendeu a não enxergar.
 
 > Não entrei na computação por vocação nem por privilégio. Entrei porque a onda de automação estava chegando e eu preferi aprender a nadar. O que descobri no caminho é que a mesma ferramenta que me tira o emprego pode ser usada para explicar, a quem nunca teve acesso, por que ele está sendo tirado.
@@ -92,6 +97,33 @@ Foi minha tentativa de provar que dá para rodar orquestração de agentes local
 **[Core-Forense-Secure-Ledger](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)** · *jun/2026*
 Governança de dados e defesa contra sabotagem interna em bancos relacionais.
 `TypeScript` `PostgreSQL`
+
+---
+
+## Engenharia em andamento
+
+O que sustenta o resto hoje, em repositórios privados:
+
+- **SOBER** — assistente pessoal e plataforma de agentes de IA, self-hosted: recebe pedidos por mensagem, executa com aprovação humana nas ações de risco e deixa trilha de auditoria.
+- **Harness pessoal de desenvolvimento** — regras, guardas e gates que governam agentes que escrevem código (Claude, Codex, Antigravity, Kiro). Cada falha encontrada vira guarda permanente, com um teste que prova que ela morde.
+
+```mermaid
+flowchart LR
+  P[Pedido] --> O[Coordenador]
+  O --> R{Ação de risco?}
+  R -- sim --> A[Aprovação humana]
+  R -- não --> E[Agente executa]
+  A --> E
+  E --> G[Gate: revisão de outro modelo + testes]
+  G --> T[(Trilha de auditoria)]
+```
+
+**LUDOC Academy** *(em breve)* — newsletter diária com a pesquisa do estado da arte em agentes de IA, com fontes datadas, e o que aprendemos construindo. A LUDOC de antes (orquestrador, acima) foi encerrada; a Academy é o que ficou dela: estudo público.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg">
+  <img alt="Gráfico animado das contribuições no GitHub" src="dist/snake-light.svg">
+</picture>
 
 ---
 
