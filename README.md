@@ -22,7 +22,7 @@ Ciência da Computação na UDF, em curso. Aberto a **projetos de freelance e co
 Repositórios privados; as páginas de cada estudo de caso entram no portfólio em breve.
 
 **Harness de desenvolvimento: agentes que não conseguem fazer merge de código ruim.**
-Coordeno agentes de código (Claude, Codex, Antigravity, Kiro) com posse de missão, gate canônico e revisão independente entre modelos. Só em 1º de dezembro de 2026, numa única mudança de segurança, o revisor barrou nove versões seguidas, cada uma por um defeito real (permissão de arquivo alargada, guarda que não cobria o que prometia, cliente liberado sem proteção), até a versão certa entrar.
+Coordeno agentes de código (Claude, Codex, Antigravity, Kiro) com posse de missão, gate canônico e revisão independente entre modelos. Em 1º de dezembro de 2026, numa única mudança de segurança, o revisor barrou a entrega sete vezes antes de ela ir para o código, quase sempre por um defeito real (arquivo de configuração que ficaria legível por outros usuários, guarda que não cobria o que prometia, cliente liberado sem proteção).
 
 **SOBER: um assistente que pede antes de agir.**
 Faz tarefas por mensagem (agenda, e-mail, arquivos, código) e para antes de qualquer ação de risco: enviar, pagar, apagar ou publicar espera aprovação, e tudo fica numa trilha de auditoria. Roda na minha máquina e uso todo dia. A barra de controle em Swift ocupa 46 MB; por isso ela fica, e o esforço de leveza vai para a API.
