@@ -13,52 +13,250 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 
 | Área | Nível | Com estudo | Construídos | Estudando | Próximo projeto que sobe esta área |
 |---|---:|---:|---:|---:|---|
-| Deep learning e modelos | 0 | 0 | 0 | 0 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
-| Infraestrutura e DevOps | 0 | 0 | 0 | 0 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
-| Computação gráfica e jogos | 0 | 0 | 0 | 0 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
-| Segurança | 0 | 0 | 0 | 0 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
-| Produto e negócio | 0 | 0 | 0 | 0 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
-| Tecnologia social e pesquisa | 0 | 0 | 0 | 0 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
-| Frontend e acessibilidade | 10 | 10 | 1 | 0 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
-| Agentes e orquestração | 12 | 12 | 1 | 0 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
-| Verificação e avaliação | 12 | 16 | 1 | 1 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
-| Dados, PLN e IA clássica | 12 | 12 | 1 | 0 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
-| Engenharia de software | 12 | 12 | 1 | 0 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
+| Segurança | 16 | 16 | 2 | 0 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
+| Infraestrutura e DevOps | 23 | 27 | 3 | 1 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
+| Deep learning e modelos | 31 | 57 | 5 | 9 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
+| Verificação e avaliação | 36 | 48 | 4 | 4 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
+| Agentes e orquestração | 55 | 85 | 10 | 22 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
+| Produto e negócio | 55 | 58 | 9 | 1 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
+| Computação gráfica e jogos | 59 | 69 | 10 | 5 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
+| Dados, PLN e IA clássica | 64 | 79 | 12 | 10 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
+| Tecnologia social e pesquisa | 64 | 64 | 14 | 0 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
+| Engenharia de software | 92 | 95 | 29 | 7 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
+| Frontend e acessibilidade | 93 | 95 | 35 | 4 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
 
 ## Repositórios por área
 
-### Agentes e orquestração (nível 12)
+### Frontend e acessibilidade (nível 93)
+- [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
+- [interfaces-usuario](https://github.com/Lucasdoreac/interfaces-usuario)
+- [ASSASSINASSEMOS](https://github.com/Lucasdoreac/ASSASSINASSEMOS) · [site](https://lucasdoreac.github.io/ASSASSINASSEMOS/)
+- [gemini-web-mcp](https://github.com/Lucasdoreac/gemini-web-mcp)
+- [itch-html5-publishing-skill](https://github.com/Lucasdoreac/itch-html5-publishing-skill)
+- [hello-triangle-web-csharp](https://github.com/Lucasdoreac/hello-triangle-web-csharp)
+- [editorial](https://github.com/Lucasdoreac/editorial)
+- [taverna-da-impressao-site](https://github.com/Lucasdoreac/taverna-da-impressao-site)
+- [guerra-cultural](https://github.com/Lucasdoreac/guerra-cultural)
+- [teste-vocacional-computacao](https://github.com/Lucasdoreac/teste-vocacional-computacao)
+- [expo-app](https://github.com/Lucasdoreac/expo-app)
+- [poo-conceitos-fundamentais](https://github.com/Lucasdoreac/poo-conceitos-fundamentais)
+- [portfolio-lucas-cardoso](https://github.com/Lucasdoreac/portfolio-lucas-cardoso)
+- [portfolio-ludoc](https://github.com/Lucasdoreac/portfolio-ludoc)
+- [projetos](https://github.com/Lucasdoreac/projetos)
+- [zipan](https://github.com/Lucasdoreac/zipan)
+- [exercicio01Grupo05](https://github.com/Lucasdoreac/exercicio01Grupo05)
+- [O-segredo-por-tras-dos-segredos](https://github.com/Lucasdoreac/O-segredo-por-tras-dos-segredos)
+- [uml](https://github.com/Lucasdoreac/uml) · [site](https://lucasdoreac.github.io/uml/)
+- [expo-investimentos-demo](https://github.com/Lucasdoreac/expo-investimentos-demo)
+- [Gerador-de-JSON-para-Perguntas](https://github.com/Lucasdoreac/Gerador-de-JSON-para-Perguntas)
+- [tonnetz](https://github.com/Lucasdoreac/tonnetz)
+- [2uni-doces-magicos](https://github.com/Lucasdoreac/2uni-doces-magicos) · [site](https://lucasdoreac.github.io/2uni-doces-magicos)
+- [mutley-motos-site](https://github.com/Lucasdoreac/mutley-motos-site) · [site](https://mutley-motos-site.pages.dev)
+- [campus](https://github.com/Lucasdoreac/campus)
+- [test-auto-ai](https://github.com/Lucasdoreac/test-auto-ai)
+- [tiktok-ai-content-plan](https://github.com/Lucasdoreac/tiktok-ai-content-plan)
+- [horus-tabacaria](https://github.com/Lucasdoreac/horus-tabacaria)
+- [programacao-orientada-objetos](https://github.com/Lucasdoreac/programacao-orientada-objetos)
+- [fundamentos-uml](https://github.com/Lucasdoreac/fundamentos-uml)
+- [udf-computacao-noturno](https://github.com/Lucasdoreac/udf-computacao-noturno)
+- [udf-computacao-enhanced](https://github.com/Lucasdoreac/udf-computacao-enhanced)
+- [learning-platform](https://github.com/Lucasdoreac/learning-platform)
+- [tudo](https://github.com/Lucasdoreac/tudo)
+- [fullstack-progress-tracker](https://github.com/Lucasdoreac/fullstack-progress-tracker)
+- Estudando: [ladderly-3](https://github.com/Lucasdoreac/ladderly-3), [nlm](https://github.com/Lucasdoreac/nlm), [Retrieval-based-Voice-Conversion-WebUI](https://github.com/Lucasdoreac/Retrieval-based-Voice-Conversion-WebUI), [three.ws](https://github.com/Lucasdoreac/three.ws)
+
+### Engenharia de software (nível 92)
+- [github-achievements-lab](https://github.com/Lucasdoreac/github-achievements-lab)
+- [squad6-labtech-documentacao](https://github.com/Lucasdoreac/squad6-labtech-documentacao)
+- [reservas-analise-publica](https://github.com/Lucasdoreac/reservas-analise-publica)
 - [blackboard-mcp](https://github.com/Lucasdoreac/blackboard-mcp)
+- [python-services](https://github.com/Lucasdoreac/python-services)
+- [supreme-test-framework](https://github.com/Lucasdoreac/supreme-test-framework)
+- [labtech-reservas](https://github.com/Lucasdoreac/labtech-reservas)
+- [shared-resources](https://github.com/Lucasdoreac/shared-resources)
+- [dev-local](https://github.com/Lucasdoreac/dev-local)
+- [teachers-allocation](https://github.com/Lucasdoreac/teachers-allocation)
+- [squad3-reserva-salas](https://github.com/Lucasdoreac/squad3-reserva-salas)
+- [udf-computacao-noturno-diario](https://github.com/Lucasdoreac/udf-computacao-noturno-diario)
+- [poo-conceitos-fundamentais](https://github.com/Lucasdoreac/poo-conceitos-fundamentais)
+- [portfolio-lucas-cardoso](https://github.com/Lucasdoreac/portfolio-lucas-cardoso)
+- [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
+- [skill-creator](https://github.com/Lucasdoreac/skill-creator)
+- [moss-tts-kokoro-ptbr-dora](https://github.com/Lucasdoreac/moss-tts-kokoro-ptbr-dora)
+- [minecraft-crossplay-lan](https://github.com/Lucasdoreac/minecraft-crossplay-lan)
+- [mutuapix-n8n](https://github.com/Lucasdoreac/mutuapix-n8n)
+- [mutuapix-admin](https://github.com/Lucasdoreac/mutuapix-admin)
+- [BIBLIOTECA-A1](https://github.com/Lucasdoreac/BIBLIOTECA-A1)
+- [ai-quality-assurance-cpbr2025](https://github.com/Lucasdoreac/ai-quality-assurance-cpbr2025)
+- [cp](https://github.com/Lucasdoreac/cp)
+- [documentacao-4.0-campus-party-2025](https://github.com/Lucasdoreac/documentacao-4.0-campus-party-2025) · [site](https://lucasdoreac.github.io/documentacao-4.0-campus-party-2025/)
+- [php-mcp-protocol-server](https://github.com/Lucasdoreac/php-mcp-protocol-server)
+- [EstruturasDeDados](https://github.com/Lucasdoreac/EstruturasDeDados)
+- [programacao-orientada-objetos](https://github.com/Lucasdoreac/programacao-orientada-objetos)
+- [sonhos-magicos-poo](https://github.com/Lucasdoreac/sonhos-magicos-poo)
+- [tcc-limark](https://github.com/Lucasdoreac/tcc-limark)
+- Estudando: [anthropic-quickstarts](https://github.com/Lucasdoreac/anthropic-quickstarts), [godot-mcp](https://github.com/Lucasdoreac/godot-mcp), [LUDOC-s-gemini-mcp-tool](https://github.com/Lucasdoreac/LUDOC-s-gemini-mcp-tool), [medo-delirio-api](https://github.com/Lucasdoreac/medo-delirio-api), [POO_python-orientacao-a-objetos](https://github.com/Lucasdoreac/POO_python-orientacao-a-objetos), [public-apis](https://github.com/Lucasdoreac/public-apis), [three.ws](https://github.com/Lucasdoreac/three.ws)
 
-### Verificação e avaliação (nível 12)
+### Dados, PLN e IA clássica (nível 64)
+- [marketplace-conectores](https://github.com/Lucasdoreac/marketplace-conectores)
+- [reservas-analise-publica](https://github.com/Lucasdoreac/reservas-analise-publica)
 - [filtro-spam-lfa](https://github.com/Lucasdoreac/filtro-spam-lfa)
-- Estudando: [some-eval-fork](https://github.com/Lucasdoreac/some-eval-fork)
+- [video-lfa](https://github.com/Lucasdoreac/video-lfa)
+- [triagem-mensagens-lfa](https://github.com/Lucasdoreac/triagem-mensagens-lfa)
+- [teachers-allocation](https://github.com/Lucasdoreac/teachers-allocation)
+- [Alfabetiza-o-Emocional-em-Lares-Tradicionais](https://github.com/Lucasdoreac/Alfabetiza-o-Emocional-em-Lares-Tradicionais)
+- [reddit-language-analysis](https://github.com/Lucasdoreac/reddit-language-analysis)
+- [magia-negra-analysis](https://github.com/Lucasdoreac/magia-negra-analysis)
+- [LFA](https://github.com/Lucasdoreac/LFA)
+- [Teste_A2_23-04-2025_LUCAS_DOREA_RGM37277782](https://github.com/Lucasdoreac/Teste_A2_23-04-2025_LUCAS_DOREA_RGM37277782)
+- [fundamentos-uml](https://github.com/Lucasdoreac/fundamentos-uml)
+- Estudando: [anthropic-cookbook](https://github.com/Lucasdoreac/anthropic-cookbook), [data_meme_bolsonaro](https://github.com/Lucasdoreac/data_meme_bolsonaro), [InteligenciaArtificial_LinguagensFormais_Automatos](https://github.com/Lucasdoreac/InteligenciaArtificial_LinguagensFormais_Automatos), [LFA-1](https://github.com/Lucasdoreac/LFA-1), [LUDOC-s-gemini-mcp-tool](https://github.com/Lucasdoreac/LUDOC-s-gemini-mcp-tool), [LUDOCs-claude-code-analysis](https://github.com/Lucasdoreac/LUDOCs-claude-code-analysis), [nlm](https://github.com/Lucasdoreac/nlm), [RAG-TCC](https://github.com/Lucasdoreac/RAG-TCC), [Retrieval-based-Voice-Conversion-WebUI](https://github.com/Lucasdoreac/Retrieval-based-Voice-Conversion-WebUI), [StyleTTS2](https://github.com/Lucasdoreac/StyleTTS2)
 
-### Dados, PLN e IA clássica (nível 12)
-- [filtro-spam-lfa](https://github.com/Lucasdoreac/filtro-spam-lfa)
+### Tecnologia social e pesquisa (nível 64)
+- [alternativas-software-ptbr](https://github.com/Lucasdoreac/alternativas-software-ptbr)
+- [estagio-publico](https://github.com/Lucasdoreac/estagio-publico)
+- [Question-rio-de-Perspectiva](https://github.com/Lucasdoreac/Question-rio-de-Perspectiva)
+- [guia-cultivo-cannabis](https://github.com/Lucasdoreac/guia-cultivo-cannabis)
+- [Alfabetiza-o-Emocional-em-Lares-Tradicionais](https://github.com/Lucasdoreac/Alfabetiza-o-Emocional-em-Lares-Tradicionais)
+- [EcoGov](https://github.com/Lucasdoreac/EcoGov)
+- [autoavaliacao-autossabotagem](https://github.com/Lucasdoreac/autoavaliacao-autossabotagem)
+- [o-terminal](https://github.com/Lucasdoreac/o-terminal)
+- [guia-financeiro-etico-computacao](https://github.com/Lucasdoreac/guia-financeiro-etico-computacao)
+- [neurodivergencia-diagnostico-tardio](https://github.com/Lucasdoreac/neurodivergencia-diagnostico-tardio)
+- [reddit-language-analysis](https://github.com/Lucasdoreac/reddit-language-analysis)
+- [questionario-autoavaliacao](https://github.com/Lucasdoreac/questionario-autoavaliacao)
+- [guia-definitivo-redes](https://github.com/Lucasdoreac/guia-definitivo-redes)
+- [claude-mcp-toolkit](https://github.com/Lucasdoreac/claude-mcp-toolkit)
 
-### Engenharia de software (nível 12)
+### Computação gráfica e jogos (nível 59)
+- [itch-html5-publishing-skill](https://github.com/Lucasdoreac/itch-html5-publishing-skill)
+- [hello-triangle-web-csharp](https://github.com/Lucasdoreac/hello-triangle-web-csharp)
+- [hako-labs-addons](https://github.com/Lucasdoreac/hako-labs-addons)
+- [learn_lwjgl](https://github.com/Lucasdoreac/learn_lwjgl)
+- [taverna-da-impressao-site](https://github.com/Lucasdoreac/taverna-da-impressao-site)
+- [LearnSilk.NET](https://github.com/Lucasdoreac/LearnSilk.NET)
+- [appProvaA1Celular](https://github.com/Lucasdoreac/appProvaA1Celular)
+- [projeto-final](https://github.com/Lucasdoreac/projeto-final)
+- [MeusApps](https://github.com/Lucasdoreac/MeusApps)
+- [minecraft-crossplay-lan](https://github.com/Lucasdoreac/minecraft-crossplay-lan)
+- Estudando: [data_meme_bolsonaro](https://github.com/Lucasdoreac/data_meme_bolsonaro), [godot-mcp](https://github.com/Lucasdoreac/godot-mcp), [MeltyTool](https://github.com/Lucasdoreac/MeltyTool), [three.ws](https://github.com/Lucasdoreac/three.ws), [vtracer](https://github.com/Lucasdoreac/vtracer)
+
+### Agentes e orquestração (nível 55)
 - [blackboard-mcp](https://github.com/Lucasdoreac/blackboard-mcp)
+- [gemini-web-mcp](https://github.com/Lucasdoreac/gemini-web-mcp)
+- [dev-local](https://github.com/Lucasdoreac/dev-local)
+- [mauidevtools](https://github.com/Lucasdoreac/mauidevtools)
+- [agente-carbono-llm](https://github.com/Lucasdoreac/agente-carbono-llm)
+- [agente-codigo-inteligente](https://github.com/Lucasdoreac/agente-codigo-inteligente)
+- [claudecodeludoc](https://github.com/Lucasdoreac/claudecodeludoc)
+- [cpbr-2025-ai-documentation-demo](https://github.com/Lucasdoreac/cpbr-2025-ai-documentation-demo) · [site](https://lucasdoreac.github.io/cpbr-2025-ai-documentation-demo)
+- [php-mcp-protocol-server](https://github.com/Lucasdoreac/php-mcp-protocol-server)
+- [claude-mcp-toolkit](https://github.com/Lucasdoreac/claude-mcp-toolkit)
+- Estudando: [A2A](https://github.com/Lucasdoreac/A2A), [ai-memory](https://github.com/Lucasdoreac/ai-memory), [anthropic-cookbook](https://github.com/Lucasdoreac/anthropic-cookbook), [astryx](https://github.com/Lucasdoreac/astryx), [chrome-devtools-mcp](https://github.com/Lucasdoreac/chrome-devtools-mcp), [elephant-goldfish-model](https://github.com/Lucasdoreac/elephant-goldfish-model), [godot-mcp](https://github.com/Lucasdoreac/godot-mcp), [groq-desktop-beta](https://github.com/Lucasdoreac/groq-desktop-beta), [hermes-agent](https://github.com/Lucasdoreac/hermes-agent), [k-dense-byok](https://github.com/Lucasdoreac/k-dense-byok), [LUDOC-s-gemini-mcp-tool](https://github.com/Lucasdoreac/LUDOC-s-gemini-mcp-tool), [Ludoc-s-OmniRoute](https://github.com/Lucasdoreac/Ludoc-s-OmniRoute), [ludoc-storm](https://github.com/Lucasdoreac/ludoc-storm), [LUDOCs-autoresearch](https://github.com/Lucasdoreac/LUDOCs-autoresearch), [LUDOCs-claude-code-2.1.88](https://github.com/Lucasdoreac/LUDOCs-claude-code-2.1.88), [LUDOCs-claude-code-analysis](https://github.com/Lucasdoreac/LUDOCs-claude-code-analysis), [LUDOCs-reversa](https://github.com/Lucasdoreac/LUDOCs-reversa), [MiniCPM](https://github.com/Lucasdoreac/MiniCPM), [rea](https://github.com/Lucasdoreac/rea), [snake](https://github.com/Lucasdoreac/snake), [superpowers](https://github.com/Lucasdoreac/superpowers), [three.ws](https://github.com/Lucasdoreac/three.ws)
 
-### Frontend e acessibilidade (nível 10)
-- [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io) · [site](https://lucasdoreac.github.io)
+### Produto e negócio (nível 55)
+- [marketplace-conectores](https://github.com/Lucasdoreac/marketplace-conectores)
+- [proposta-pet-rosangela](https://github.com/Lucasdoreac/proposta-pet-rosangela)
+- [editorial](https://github.com/Lucasdoreac/editorial)
+- [taverna-da-impressao-site](https://github.com/Lucasdoreac/taverna-da-impressao-site)
+- [guia-financeiro-etico-computacao](https://github.com/Lucasdoreac/guia-financeiro-etico-computacao)
+- [bendito-atelier-marketplace](https://github.com/Lucasdoreac/bendito-atelier-marketplace)
+- [taverna-wp-theme](https://github.com/Lucasdoreac/taverna-wp-theme)
+- [code-tracking](https://github.com/Lucasdoreac/code-tracking)
+- [meu_projeto_financeiro](https://github.com/Lucasdoreac/meu_projeto_financeiro)
+- Estudando: [sure](https://github.com/Lucasdoreac/sure)
 
-### Deep learning e modelos (nível 0)
+### Verificação e avaliação (nível 36)
+- [supreme-test-framework](https://github.com/Lucasdoreac/supreme-test-framework)
+- [filtro-spam-lfa](https://github.com/Lucasdoreac/filtro-spam-lfa)
+- [hako-labs-addons](https://github.com/Lucasdoreac/hako-labs-addons)
+- [test-auto-ai](https://github.com/Lucasdoreac/test-auto-ai)
+- Estudando: [DeepInfer](https://github.com/Lucasdoreac/DeepInfer), [Fabric](https://github.com/Lucasdoreac/Fabric), [Ludoc-s-OmniRoute](https://github.com/Lucasdoreac/Ludoc-s-OmniRoute), [superpowers](https://github.com/Lucasdoreac/superpowers)
 
-### Infraestrutura e DevOps (nível 0)
+### Deep learning e modelos (nível 31)
+- [squad6-labtech-documentacao](https://github.com/Lucasdoreac/squad6-labtech-documentacao)
+- [mauidevtools](https://github.com/Lucasdoreac/mauidevtools)
+- [python-ai-image-env](https://github.com/Lucasdoreac/python-ai-image-env)
+- [php-mcp-protocol-server](https://github.com/Lucasdoreac/php-mcp-protocol-server)
+- [fundamentos-uml](https://github.com/Lucasdoreac/fundamentos-uml)
+- Estudando: [DeepInfer](https://github.com/Lucasdoreac/DeepInfer), [elephant-goldfish-model](https://github.com/Lucasdoreac/elephant-goldfish-model), [Ludoc-s-OmniRoute](https://github.com/Lucasdoreac/Ludoc-s-OmniRoute), [LUDOCs-autoresearch](https://github.com/Lucasdoreac/LUDOCs-autoresearch), [Retrieval-based-Voice-Conversion-WebUI](https://github.com/Lucasdoreac/Retrieval-based-Voice-Conversion-WebUI), [StyleTTS2](https://github.com/Lucasdoreac/StyleTTS2), [terrain-diffusion](https://github.com/Lucasdoreac/terrain-diffusion), [trabalho-academico-limarka](https://github.com/Lucasdoreac/trabalho-academico-limarka), [TTS](https://github.com/Lucasdoreac/TTS)
 
-### Computação gráfica e jogos (nível 0)
+### Infraestrutura e DevOps (nível 23)
+- [dev-local](https://github.com/Lucasdoreac/dev-local)
+- [batatinha-gourmet](https://github.com/Lucasdoreac/batatinha-gourmet)
+- [bendito-atelier-marketplace](https://github.com/Lucasdoreac/bendito-atelier-marketplace)
+- Estudando: [anthropic-quickstarts](https://github.com/Lucasdoreac/anthropic-quickstarts)
 
-### Segurança (nível 0)
-
-### Produto e negócio (nível 0)
-
-### Tecnologia social e pesquisa (nível 0)
+### Segurança (nível 16)
+- [triagem-mensagens-lfa](https://github.com/Lucasdoreac/triagem-mensagens-lfa)
+- [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
 
 ## Candidatos a página publicada (tem front e ainda não tem site)
 
-- Nenhum.
+- [Alfabetiza-o-Emocional-em-Lares-Tradicionais](https://github.com/Lucasdoreac/Alfabetiza-o-Emocional-em-Lares-Tradicionais)
+- [autoavaliacao-autossabotagem](https://github.com/Lucasdoreac/autoavaliacao-autossabotagem)
+- [bendito-atelier-marketplace](https://github.com/Lucasdoreac/bendito-atelier-marketplace)
+- [campus](https://github.com/Lucasdoreac/campus)
+- [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
+- [editorial](https://github.com/Lucasdoreac/editorial)
+- [estagio-publico](https://github.com/Lucasdoreac/estagio-publico)
+- [exercicio01Grupo05](https://github.com/Lucasdoreac/exercicio01Grupo05)
+- [expo-app](https://github.com/Lucasdoreac/expo-app)
+- [expo-investimentos-demo](https://github.com/Lucasdoreac/expo-investimentos-demo)
+- [fundamentos-uml](https://github.com/Lucasdoreac/fundamentos-uml)
+- [Gerador-de-JSON-para-Perguntas](https://github.com/Lucasdoreac/Gerador-de-JSON-para-Perguntas)
+- [guerra-cultural](https://github.com/Lucasdoreac/guerra-cultural)
+- [guia-cultivo-cannabis](https://github.com/Lucasdoreac/guia-cultivo-cannabis)
+- [guia-definitivo-redes](https://github.com/Lucasdoreac/guia-definitivo-redes)
+- [guia-financeiro-etico-computacao](https://github.com/Lucasdoreac/guia-financeiro-etico-computacao)
+- [hako-labs-addons](https://github.com/Lucasdoreac/hako-labs-addons)
+- [hello-triangle-web-csharp](https://github.com/Lucasdoreac/hello-triangle-web-csharp)
+- [horus-tabacaria](https://github.com/Lucasdoreac/horus-tabacaria)
+- [interfaces-usuario](https://github.com/Lucasdoreac/interfaces-usuario)
+- [learning-platform](https://github.com/Lucasdoreac/learning-platform)
+- [Lucasdoreac](https://github.com/Lucasdoreac/Lucasdoreac)
+- [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
+- [magia-negra-analysis](https://github.com/Lucasdoreac/magia-negra-analysis)
+- [neurodivergencia-diagnostico-tardio](https://github.com/Lucasdoreac/neurodivergencia-diagnostico-tardio)
+- [O-segredo-por-tras-dos-segredos](https://github.com/Lucasdoreac/O-segredo-por-tras-dos-segredos)
+- [php-mcp-protocol-server](https://github.com/Lucasdoreac/php-mcp-protocol-server)
+- [poo-conceitos-fundamentais](https://github.com/Lucasdoreac/poo-conceitos-fundamentais)
+- [portfolio-lucas-cardoso](https://github.com/Lucasdoreac/portfolio-lucas-cardoso)
+- [portfolio-ludoc](https://github.com/Lucasdoreac/portfolio-ludoc)
+- [programacao-orientada-objetos](https://github.com/Lucasdoreac/programacao-orientada-objetos)
+- [projetos](https://github.com/Lucasdoreac/projetos)
+- [proposta-pet-rosangela](https://github.com/Lucasdoreac/proposta-pet-rosangela)
+- [Question-rio-de-Perspectiva](https://github.com/Lucasdoreac/Question-rio-de-Perspectiva)
+- [questionario-autoavaliacao](https://github.com/Lucasdoreac/questionario-autoavaliacao)
+- [reservas-analise-publica](https://github.com/Lucasdoreac/reservas-analise-publica)
+- [taverna-da-impressao-site](https://github.com/Lucasdoreac/taverna-da-impressao-site)
+- [test-auto-ai](https://github.com/Lucasdoreac/test-auto-ai)
+- [teste-vocacional-computacao](https://github.com/Lucasdoreac/teste-vocacional-computacao)
+- [tiktok-ai-content-plan](https://github.com/Lucasdoreac/tiktok-ai-content-plan)
+- [tonnetz](https://github.com/Lucasdoreac/tonnetz)
+- [tudo](https://github.com/Lucasdoreac/tudo)
+- [udf-computacao-enhanced](https://github.com/Lucasdoreac/udf-computacao-enhanced)
+- [udf-computacao-noturno](https://github.com/Lucasdoreac/udf-computacao-noturno)
+- [video-lfa](https://github.com/Lucasdoreac/video-lfa)
+- [zipan](https://github.com/Lucasdoreac/zipan)
 
 ## Sem área (ajustar em radar/radar.toml)
 
-- Nenhum.
+- assistente-pessoal-ia
+- carmilla-poster
+- chatbot-empresarial
+- course-diary
+- curriculum-vitae
+- dotnet-maui
+- eco-abissal
+- edd2
+- ERP-NF
+- free-system-cleaner-vs-iobit-scam
+- gravity-falls-arg
+- Limark_TCC_IVANIL
+- literatura-inglesa-norte-americana
+- Lucasdoreac
+- ludoc-front-aistudio
+- Ludoc.labs
+- primeiroApp-MAUI
+- skills-introduction-to-github

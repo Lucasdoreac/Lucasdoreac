@@ -153,23 +153,23 @@ Abra uma [issue](https://github.com/Lucasdoreac/Lucasdoreac/issues) ou me chame 
   <img alt="Barra de progresso do nível geral" src="dist/jogo-barra-light.svg">
 </picture>
 
-**Nível 5/100** — XP total acumulado: 18.6
+**Nível 53/100** — XP total acumulado: 331.4
 
 ### ⚔️ Quests por área
 
 | Área | Faixa | XP | Nível | Próxima missão |
 |---|---|---:|---:|---|
-| 🤖 Agentes e orquestração | Aprendiz | 4.0 | 12 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
-| ⚙️ Engenharia de software | Aprendiz | 4.0 | 12 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
-| 🧪 Verificação e avaliação | Aprendiz | 3.8 | 12 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
-| 📊 Dados, PLN e IA clássica | Aprendiz | 3.8 | 12 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
-| 🎨 Frontend e acessibilidade | Aprendiz | 3.0 | 10 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
-| 🧠 Deep learning e modelos | Recruta | 0.0 | 0 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
-| 🏗️ Infraestrutura e DevOps | Recruta | 0.0 | 0 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
-| 🎮 Computação gráfica e jogos | Recruta | 0.0 | 0 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
-| 🔒 Segurança | Recruta | 0.0 | 0 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
-| 💼 Produto e negócio | Recruta | 0.0 | 0 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
-| 🌱 Tecnologia social e pesquisa | Recruta | 0.0 | 0 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
+| 🎨 Frontend e acessibilidade | Mestre | 81.3 | 93 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
+| ⚙️ Engenharia de software | Mestre | 76.6 | 92 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
+| 🌱 Tecnologia social e pesquisa | Especialista | 30.8 | 64 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
+| 📊 Dados, PLN e IA clássica | Especialista | 30.5 | 64 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
+| 🎮 Computação gráfica e jogos | Especialista | 26.7 | 59 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
+| 💼 Produto e negócio | Especialista | 24.2 | 55 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
+| 🤖 Agentes e orquestração | Especialista | 23.7 | 55 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
+| 🧪 Verificação e avaliação | Artesão | 13.2 | 36 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
+| 🧠 Deep learning e modelos | Artesão | 11.2 | 31 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
+| 🏗️ Infraestrutura e DevOps | Artesão | 8.0 | 23 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
+| 🔒 Segurança | Aprendiz | 5.2 | 16 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
 
 ### 🌳 Árvore de talentos
 
