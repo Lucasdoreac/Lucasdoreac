@@ -1,0 +1,28 @@
+# Regenera o radar de atributos todo dia: todo repositório público novo entra sozinho.
+name: radar
+on:
+  schedule:
+    - cron: "41 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["radar/**"]
+permissions:
+  contents: write
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python radar/radar.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit só se mudou
+        run: |
+          git config user.name "lucasdoreac"
+          git config user.email "lucasdoreac@users.noreply.github.com"
+          git add dist/radar-*.svg RADAR.md
+          git diff --cached --quiet || (git commit -m "Atualiza o radar de atributos" && git push)

@@ -1,0 +1,73 @@
+# Radar de atributos: cada área é um eixo do polígono. Um repositório soma pontos nas áreas cujas palavras-chave
+# aparecem no nome, na descrição, nos tópicos ou na linguagem. "ajustes" corrige a classificação à mão.
+# Forks contam como "estudando" (anel tracejado), não como "construído".
+
+usuario = "Lucasdoreac"
+
+[[area]]
+nome = "Agentes e orquestração"
+chaves = ["agent", "agente", "mcp", "harness", "continuity", "kagenti", "sober", "orquestr", "hermes", "claude", "codex", "copilot", "llm"]
+proximo = "Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo)."
+
+[[area]]
+nome = "Verificação e avaliação"
+chaves = ["eval", "evals", "testing", "tests", "framework", "gate", "verific", "benchmark", "qa", "lint"]
+proximo = "Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals')."
+
+[[area]]
+nome = "Deep learning e modelos"
+chaves = ["deep", "infer", "decoding", "neural", "torch", "train", "model", "gnm", "groot", "vision", "speculative", "diffusion", "whisper", "embedding"]
+proximo = "Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB."
+
+[[area]]
+nome = "Dados, PLN e IA clássica"
+chaves = ["nlp", "pln", "spam", "triagem", "language", "analise", "analysis", "dados", "data", "notebook", "jupyter", "automato", "lfa", "rag", "especialista"]
+proximo = "Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida."
+
+[[area]]
+nome = "Engenharia de software"
+chaves = ["service", "services", "api", "reserva", "reservas", "labtech", "squad", "backend", "server", "allocation", "poo", "documentacao", "shared", "sistema"]
+proximo = "Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria."
+
+[[area]]
+nome = "Infraestrutura e DevOps"
+chaves = ["docker", "wsl", "vps", "setup", "deploy", "infra", "infrastructure", "backup", "migracao", "launchd", "ubuntu", "fedora", "harness"]
+proximo = "Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação."
+
+[[area]]
+nome = "Frontend e acessibilidade"
+chaves = ["interface", "interfaces", "ux", "site", "portfolio", "portfólio", "expo", "acessib", "web", "frontend"]
+proximo = "Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois."
+
+[[area]]
+nome = "Computação gráfica e jogos"
+chaves = ["opengl", "lwjgl", "silk", "voxel", "triangle", "webgl", "minecraft", "addon", "three", "vtracer", "melty", "unity", "itch", "glsl", "3d", "game", "jogo", "rig"]
+proximo = "Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado."
+
+[[area]]
+nome = "Segurança"
+chaves = ["security", "segur", "pentest", "red team", "strix", "t3mp3st", "tor", "secret", "audit", "forense", "ledger"]
+proximo = "Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça."
+
+[[area]]
+nome = "Produto e negócio"
+chaves = ["ecommerce", "e-commerce", "loja", "taverna", "editorial", "kdp", "marketplace", "proposta", "finan", "vendas", "superapp", "cliente"]
+proximo = "Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente."
+
+[[area]]
+nome = "Tecnologia social e pesquisa"
+chaves = ["racismo", "magia-negra", "reddit", "guia", "teste-vocacional", "autoavaliacao", "autossabotagem", "neurodiverg", "cannabis", "guerra-cultural", "perspectiva", "alfabetiza", "ecogov", "dnp", "terminal", "estagio", "alternativas", "psicoeduc"]
+proximo = "Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou."
+
+# Correções manuais: nome do repositório -> áreas (substitui a classificação automática).
+[ajustes]
+"Lucasdoreac" = []
+"lucasdoreac.github.io" = ["Frontend e acessibilidade"]
+"curriculum-vitae" = []
+"blackboard-mcp" = ["Agentes e orquestração", "Engenharia de software"]
+"filtro-spam-lfa" = ["Dados, PLN e IA clássica", "Verificação e avaliação"]
+"triagem-mensagens-lfa" = ["Dados, PLN e IA clássica", "Segurança"]
+"teachers-allocation" = ["Engenharia de software", "Dados, PLN e IA clássica"]
+"marketplace-conectores" = ["Dados, PLN e IA clássica", "Produto e negócio"]
+"supreme-test-framework" = ["Verificação e avaliação", "Engenharia de software"]
+"Core-Forense-Secure-Ledger-" = ["Segurança", "Engenharia de software"]
