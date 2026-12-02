@@ -106,13 +106,14 @@ O que sustenta o resto hoje, em repositórios privados:
 
 - **SOBER** — assistente pessoal e plataforma de agentes de IA, self-hosted: recebe pedidos por mensagem, executa com aprovação humana nas ações de risco e deixa trilha de auditoria.
 - **Harness pessoal de desenvolvimento** — regras, guardas e gates que governam agentes que escrevem código (Claude, Codex, Antigravity, Kiro). Cada falha encontrada vira guarda permanente, com um teste que prova que ela morde.
+- **Integração com a API do WhatsApp Business (Meta developer)** — o SOBER recebe e responde mensagens pela Cloud API oficial da Meta, hoje num número de teste.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/fluxo-dark.svg">
   <img alt="Fluxo: um pedido chega ao coordenador; se a ação tem risco, espera aprovação humana; o agente executa; o gate faz testes e revisão por outro modelo; tudo fica na trilha de auditoria." src="assets/fluxo-light.svg">
 </picture>
 
-**LUDOC Academy** *(em breve)* — newsletter diária com a pesquisa do estado da arte em agentes de IA, com fontes datadas, e o que aprendemos construindo. A LUDOC de antes (orquestrador, acima) foi encerrada; a Academy é o que ficou dela: estudo público.
+**LUDOC Academy** *(em breve)* — newsletter diária com a pesquisa recente sobre agentes de IA, com fontes datadas, e o que aprendemos construindo. A LUDOC de antes (orquestrador, acima) foi encerrada; a Academy é o que ficou dela: estudo público.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg">
@@ -137,6 +138,6 @@ Minhas ferramentas existem para **aumentar autonomia**, não para cortar quadro.
 
 Aberto a conversa com quem é **trabalhador** e quer entender o que a IA está fazendo com o seu ofício; quem **empreende** e quer modernizar sem demitir; quem está no **serviço público** e precisa de soberania tecnológica; quem **escreveu um livro** e quer publicá-lo com acabamento profissional ([como faço isso](https://lucasdoreac.github.io/editorial/)); e quem tem **experiência** e quer me dar conselho honesto.
 
-Abra uma [issue](https://github.com/Lucasdoreac/Lucasdoreac/issues) ou me chame no LinkedIn.
+Mande uma mensagem pelo WhatsApp: [+55 61 99358-0909](https://wa.me/5561993580909). Também dá para abrir uma [issue](https://github.com/Lucasdoreac/Lucasdoreac/issues). LinkedIn: (link a confirmar).
 
-> Transparência é soberania. Um trabalhador que aprende a programar tem o dever de usar isso para empoderar outros trabalhadores — não para substituí-los.
+> Transparência é soberania. Um trabalhador que aprende a programar tem o dever de usar isso para dar mais autonomia a outros trabalhadores — não para substituí-los.
