@@ -45,15 +45,6 @@ Uma vigia acompanha fontes primárias sobre agentes de IA (Anthropic, OpenAI, De
 | Frontend e acessibilidade | HTML, CSS e JS modernos, tema claro e escuro, movimento reduzido, leitores de tela |
 | Pesquisa e escrita | PLN, pesquisa com fonte primária, psicoeducação, publicação de livros para autores independentes |
 
-## Radar de atributos
-
-Todos os meus repositórios públicos, classificados em 11 áreas e atualizados todo dia. O polígono cheio é o que construí; o tracejado inclui o que estou estudando. [Ver o radar completo, com o próximo projeto de cada área](RADAR.md).
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dist/radar-dark.svg">
-  <img alt="Radar de atributos por área de conhecimento" src="dist/radar-light.svg">
-</picture>
-
 ## O fio que costura tudo
 
 Meus projetos partem de uma pergunta só: **o que faz uma pessoa não conseguir enxergar a estrutura que a organiza?**
