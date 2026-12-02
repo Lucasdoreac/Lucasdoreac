@@ -30,16 +30,10 @@ Faz tarefas por mensagem (agenda, e-mail, arquivos, código) e para antes de qua
 **LUDOC Academy: pesquisa que se alimenta sozinha.**
 Uma vigia acompanha fontes primárias sobre agentes de IA (Anthropic, OpenAI, DeepMind, especificação do MCP, changelogs) e acumula o material num caderno de estudo, sem repetir nada. Daí sai uma newsletter diária com fonte e data em cada item.
 
-```mermaid
-flowchart LR
-  P[Pedido] --> O[Coordenador]
-  O --> R{Ação de risco?}
-  R -- sim --> A[Aprovação humana]
-  R -- não --> E[Agente executa]
-  A --> E
-  E --> G[Gate: testes + revisão de outro modelo]
-  G --> T[(Trilha de auditoria)]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fluxo-dark.svg">
+  <img alt="Fluxo: um pedido chega ao coordenador; se a ação tem risco, espera aprovação humana; o agente executa; o gate faz testes e revisão por outro modelo; tudo fica na trilha de auditoria." src="assets/fluxo-light.svg">
+</picture>
 
 ## Capacidades
 
