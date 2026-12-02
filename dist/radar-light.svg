@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-label="Radar de atributos com 11 áreas; o polígono cheio é o que já construí, o tracejado inclui o que estudo.">
+<rect width="900" height="600" rx="12" fill="#f6f8fa"/>
+<polygon points="450.0,250.0 477.0,257.9 495.5,279.2 499.5,307.1 487.8,332.7 464.1,348.0 435.9,348.0 412.2,332.7 400.5,307.1 404.5,279.2 423.0,257.9" fill="none" stroke="#d0d7de" stroke-width="1"/>
+<polygon points="450.0,200.0 504.1,215.9 541.0,258.5 549.0,314.2 525.6,365.5 478.2,395.9 421.8,395.9 374.4,365.5 351.0,314.2 359.0,258.5 395.9,215.9" fill="none" stroke="#d0d7de" stroke-width="1"/>
+<polygon points="450.0,150.0 531.1,173.8 586.4,237.7 598.5,321.3 563.4,398.2 492.3,443.9 407.7,443.9 336.6,398.2 301.5,321.3 313.6,237.7 368.9,173.8" fill="none" stroke="#d0d7de" stroke-width="1"/>
+<polygon points="450.0,100.0 558.1,131.7 631.9,216.9 648.0,328.5 601.1,431.0 506.3,491.9 393.7,491.9 298.9,431.0 252.0,328.5 268.1,216.9 341.9,131.7" fill="none" stroke="#d0d7de" stroke-width="1"/>
+<line x1="450" y1="300" x2="450.0" y2="100.0" stroke="#d0d7de" stroke-width="1"/>
+<line x1="450" y1="300" x2="558.1" y2="131.7" stroke="#d0d7de" stroke-width="1"/>
+<line x1="450" y1="300" x2="631.9" y2="216.9" stroke="#d0d7de" stroke-width="1"/>
+<line x1="450" y1="300" x2="648.0" y2="328.5" stroke="#d0d7de" stroke-width="1"/>
+<line x1="450" y1="300" x2="601.1" y2="431.0" stroke="#d0d7de" stroke-width="1"/>
+<line x1="450" y1="300" x2="506.3" y2="491.9" stroke="#d0d7de" stroke-width="1"/>
+<line x1="450" y1="300" x2="393.7" y2="491.9" stroke="#d0d7de" stroke-width="1"/>
+<line x1="450" y1="300" x2="298.9" y2="431.0" stroke="#d0d7de" stroke-width="1"/>
+<line x1="450" y1="300" x2="252.0" y2="328.5" stroke="#d0d7de" stroke-width="1"/>
+<line x1="450" y1="300" x2="268.1" y2="216.9" stroke="#d0d7de" stroke-width="1"/>
+<line x1="450" y1="300" x2="341.9" y2="131.7" stroke="#d0d7de" stroke-width="1"/>
+<polygon points="450.0,130.0 501.9,219.2 553.7,252.6 606.4,322.5 593.6,424.4 465.2,351.8 396.5,482.3 345.7,390.4 418.3,304.6 344.5,251.8 380.8,192.3" fill="none" stroke="#bf8700" stroke-width="2" stroke-dasharray="6 5"/>
+<polygon points="450.0,190.0 488.9,239.4 506.4,274.2 576.7,318.2 589.1,420.5 463.0,344.1 397.6,478.5 360.8,377.3 418.3,304.6 349.9,254.3 380.8,192.3" fill="#0969da" fill-opacity="0.35" stroke="#0969da" stroke-width="2.5"/>
+<text x="450.0" y="64.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Agentes e orquestração</text>
+<text x="450.0" y="80.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#57606a">nível 55</text>
+<text x="577.6" y="101.5" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Verificação e avaliação</text>
+<text x="577.6" y="117.5" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" fill="#57606a">nível 36</text>
+<text x="664.7" y="202.0" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Deep learning e modelos</text>
+<text x="664.7" y="218.0" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" fill="#57606a">nível 31</text>
+<text x="683.6" y="333.6" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Dados, PLN e IA clássica</text>
+<text x="683.6" y="349.6" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" fill="#57606a">nível 64</text>
+<text x="628.4" y="454.5" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Engenharia de software</text>
+<text x="628.4" y="470.5" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" fill="#57606a">nível 92</text>
+<text x="516.5" y="526.4" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Infraestrutura e DevOps</text>
+<text x="516.5" y="542.4" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" fill="#57606a">nível 23</text>
+<text x="383.5" y="526.4" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Frontend e acessibilidade</text>
+<text x="383.5" y="542.4" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" fill="#57606a">nível 93</text>
+<text x="271.6" y="454.5" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Computação gráfica e jogos</text>
+<text x="271.6" y="470.5" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" fill="#57606a">nível 59</text>
+<text x="216.4" y="333.6" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Segurança</text>
+<text x="216.4" y="349.6" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" fill="#57606a">nível 16</text>
+<text x="235.3" y="202.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Produto e negócio</text>
+<text x="235.3" y="218.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" fill="#57606a">nível 55</text>
+<text x="322.4" y="101.5" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Tecnologia social e pesquisa</text>
+<text x="322.4" y="117.5" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" fill="#57606a">nível 64</text>
+<text x="24" y="580" font-family="system-ui, sans-serif" font-size="12" fill="#57606a">Cheio: construído · Tracejado: com o que estudo (forks) · gerado 2026-12-02</text>
+</svg>
