@@ -140,3 +140,50 @@ Aberto a conversa com quem é **trabalhador** e quer entender o que a IA está f
 Abra uma [issue](https://github.com/Lucasdoreac/Lucasdoreac/issues) ou me chame no LinkedIn.
 
 > Transparência é soberania. Um trabalhador que aprende a programar tem o dever de usar isso para empoderar outros trabalhadores — não para substituí-los.
+
+<!-- jogo:inicio -->
+## 🎮 Painel de Progresso
+
+⚠️ **XP conta projetos públicos; não é nota de habilidade.** Projetos privados (SOBER, harness) ficam fora desta contagem.
+
+### Nível geral
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/jogo-barra-dark.svg">
+  <img alt="Barra de progresso do nível geral" src="dist/jogo-barra-light.svg">
+</picture>
+
+**Nível 5/100** — XP total acumulado: 18.6
+
+### ⚔️ Quests por área
+
+| Área | Faixa | XP | Nível | Próxima missão |
+|---|---|---:|---:|---|
+| 🤖 Agentes e orquestração | Aprendiz | 4.0 | 12 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
+| ⚙️ Engenharia de software | Aprendiz | 4.0 | 12 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
+| 🧪 Verificação e avaliação | Aprendiz | 3.8 | 12 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
+| 📊 Dados, PLN e IA clássica | Aprendiz | 3.8 | 12 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
+| 🎨 Frontend e acessibilidade | Aprendiz | 3.0 | 10 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
+| 🧠 Deep learning e modelos | Recruta | 0.0 | 0 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
+| 🏗️ Infraestrutura e DevOps | Recruta | 0.0 | 0 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
+| 🎮 Computação gráfica e jogos | Recruta | 0.0 | 0 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
+| 🔒 Segurança | Recruta | 0.0 | 0 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
+| 💼 Produto e negócio | Recruta | 0.0 | 0 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
+| 🌱 Tecnologia social e pesquisa | Recruta | 0.0 | 0 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
+
+### 🌳 Árvore de talentos
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/jogo-arvore-dark.svg">
+  <img alt="Árvore de talentos com 11 áreas mostrando nível e faixa de XP de cada uma" src="dist/jogo-arvore-light.svg">
+</picture>
+
+### 🏆 Conquistas
+
+- 🔒 **Primeiro gate verde** — Uma pull request passou em todos os testes automatizados no harness. *(bloqueado: sem prova)*
+- ✅ **Primeiro servidor MCP público** — O blackboard-mcp está publicado e acessível no GitHub. ([prova](https://github.com/Lucasdoreac/blackboard-mcp))
+- ✅ **Primeira página publicada** — Uma página pessoal está no ar via GitHub Pages. ([prova](https://lucasdoreac.github.io))
+
+<sub>Gerado automaticamente em 2026-12-02 · [como funciona](radar/radar.py)</sub>
+
+<!-- jogo:fim -->

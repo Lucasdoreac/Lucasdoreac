@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="48" viewBox="0 0 600 48" role="img" aria-label="Barra de progresso do nível geral: 5 de 100.">
+  <title>Progresso geral</title>
+  <desc>Barra de progresso do nível geral: 5 de 100.</desc>
+  <rect width="600" height="48" rx="8" fill="#0d1117"/>
+  <rect x="4" y="16" width="592" height="16" rx="6" fill="#30363d"/>
+  <rect x="4" y="16" width="22" height="16" rx="6" fill="#58a6ff"/>
+  <text x="300" y="13" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#e6edf3">Nível geral: 5/100</text>
+</svg>

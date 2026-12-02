@@ -170,14 +170,341 @@ def relatorio(areas: list[dict], repos: list[dict]) -> str:
     return "\n".join(linhas) + "\n"
 
 
+# ---------------------------------------------------------------------------
+# Gamificação
+# ---------------------------------------------------------------------------
+
+LEGENDA_XP = (
+    "⚠️ **XP conta projetos públicos; não é nota de habilidade.** "
+    "Projetos privados (SOBER, harness) ficam fora desta contagem."
+)
+
+MARCADOR_INICIO = "<!-- jogo:inicio -->"
+MARCADOR_FIM    = "<!-- jogo:fim -->"
+
+
+def faixa_xp(xp: float, faixas: list[dict]) -> str:
+    """Retorna o nome da faixa correspondente ao XP acumulado (campo construido)."""
+    nome = faixas[0]["nome"]
+    for f in faixas:
+        if xp >= f["xp_min"]:
+            nome = f["nome"]
+    return nome
+
+
+def xp_proximo_nivel(xp: float, faixas: list[dict]) -> tuple[float, float, str]:
+    """Retorna (xp_atual_na_faixa, xp_necessario_na_faixa, nome_proxima_faixa).
+
+    Se já está na última faixa, retorna (xp, xp, nome_atual).
+    """
+    for i, f in enumerate(faixas):
+        if xp < f["xp_min"]:
+            anterior = faixas[i - 1]
+            return xp - anterior["xp_min"], f["xp_min"] - anterior["xp_min"], f["nome"]
+    # Última faixa
+    return xp - faixas[-1]["xp_min"], xp - faixas[-1]["xp_min"] + 1, faixas[-1]["nome"] + " (máx)"
+
+
+def xp_total(areas: list[dict]) -> float:
+    return sum(a["construido"] for a in areas)
+
+
+def nivel_geral(areas: list[dict]) -> int:
+    """Nível geral: média dos níveis de cada área."""
+    if not areas:
+        return 0
+    return round(sum(a["nivel"] for a in areas) / len(areas))
+
+
+def avaliar_conquistas(conquistas_cfg: list[dict]) -> list[dict]:
+    """Desbloqueia uma conquista somente quando o campo 'prova' está preenchido."""
+    resultado = []
+    for c in conquistas_cfg:
+        desbloqueada = bool(c.get("prova", "").strip())
+        resultado.append({
+            "id":          c["id"],
+            "titulo":      c["titulo"],
+            "desc":        c["desc"],
+            "prova":       c.get("prova", "").strip(),
+            "desbloqueada": desbloqueada,
+        })
+    return resultado
+
+
+# ---------------------------------------------------------------------------
+# SVG: barra de progresso geral
+# ---------------------------------------------------------------------------
+
+def svg_barra(nivel_geral_val: int, tema: dict, largura: int = 600) -> str:
+    """SVG da barra de progresso do nível geral (claro ou escuro)."""
+    altura = 48
+    raio   = 8
+    preench = max(4, round(largura * nivel_geral_val / 100))
+    pct     = nivel_geral_val
+
+    cor_barra = tema["cheio"]
+    cor_fundo = tema["grade"]
+    cor_texto = tema["texto"]
+    cor_bg    = tema["fundo"]
+
+    desc_txt = f"Barra de progresso do nível geral: {pct} de 100."
+
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{largura}" height="{altura}" '
+        f'viewBox="0 0 {largura} {altura}" role="img" '
+        f'aria-label="{desc_txt}">\n'
+        f'  <title>Progresso geral</title>\n'
+        f'  <desc>{desc_txt}</desc>\n'
+        f'  <rect width="{largura}" height="{altura}" rx="{raio}" fill="{cor_bg}"/>\n'
+        f'  <rect x="4" y="16" width="{largura - 8}" height="16" rx="6" fill="{cor_fundo}"/>\n'
+        f'  <rect x="4" y="16" width="{preench - 8}" height="16" rx="6" fill="{cor_barra}"/>\n'
+        f'  <text x="{largura // 2}" y="13" text-anchor="middle" '
+        f'font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="{cor_texto}">'
+        f'Nível geral: {pct}/100</text>\n'
+        f'</svg>\n'
+    )
+
+
+# ---------------------------------------------------------------------------
+# SVG: árvore de talentos
+# ---------------------------------------------------------------------------
+
+_ICONES_AREA = {
+    "Agentes e orquestração":        "🤖",
+    "Verificação e avaliação":        "🧪",
+    "Deep learning e modelos":        "🧠",
+    "Dados, PLN e IA clássica":       "📊",
+    "Engenharia de software":         "⚙️",
+    "Infraestrutura e DevOps":        "🏗️",
+    "Frontend e acessibilidade":      "🎨",
+    "Computação gráfica e jogos":     "🎮",
+    "Segurança":                      "🔒",
+    "Produto e negócio":              "💼",
+    "Tecnologia social e pesquisa":   "🌱",
+}
+
+
+def svg_arvore(areas: list[dict], faixas: list[dict], tema: dict) -> str:
+    """SVG da árvore de talentos com as 11 áreas dispostas em três colunas."""
+    n       = len(areas)
+    colunas = 3
+    linhas  = math.ceil(n / colunas)
+    cw, ch  = 260, 80          # célula
+    pad_x   = 20
+    pad_y   = 54
+    largura = colunas * cw + 2 * pad_x
+    altura  = linhas  * ch + 2 * pad_y
+
+    cor_bg    = tema["fundo"]
+    cor_borda = tema["grade"]
+    cor_texto = tema["texto"]
+    cor_sub   = tema["suave"]
+    cor_barra = tema["cheio"]
+
+    desc_geral = (
+        "Árvore de talentos com 11 áreas. "
+        "Cada nó mostra o nome da área, o nível numérico e a faixa de XP."
+    )
+
+    partes = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{largura}" height="{altura}" '
+        f'viewBox="0 0 {largura} {altura}" role="img" aria-label="{desc_geral}">',
+        f'  <title>Árvore de talentos</title>',
+        f'  <desc>{desc_geral}</desc>',
+        f'  <rect width="{largura}" height="{altura}" rx="12" fill="{cor_bg}"/>',
+        f'  <text x="{largura // 2}" y="34" text-anchor="middle" '
+        f'font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="{cor_texto}">'
+        f'Árvore de Talentos</text>',
+    ]
+
+    for idx, area in enumerate(areas):
+        col  = idx % colunas
+        linha = idx // colunas
+        cx   = pad_x + col  * cw + cw  // 2
+        cy   = pad_y + linha * ch
+
+        xp   = area["construido"]
+        faixa = faixa_xp(xp, faixas)
+        icone = _ICONES_AREA.get(area["nome"], "●")
+        nivel_val = area["nivel"]
+        barra_larg = cw - 32
+        preench = max(4, round(barra_larg * nivel_val / 100))
+
+        # Caixa de fundo
+        partes.append(
+            f'  <rect x="{pad_x + col * cw + 6}" y="{cy + 4}" '
+            f'width="{cw - 12}" height="{ch - 10}" rx="8" '
+            f'fill="{cor_bg}" stroke="{cor_borda}" stroke-width="1.2"/>'
+        )
+        # Ícone + nome da área
+        partes.append(
+            f'  <text x="{cx}" y="{cy + 22}" text-anchor="middle" '
+            f'font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="{cor_texto}">'
+            f'{icone} {area["nome"]}</text>'
+        )
+        # Faixa e nível
+        partes.append(
+            f'  <text x="{cx}" y="{cy + 38}" text-anchor="middle" '
+            f'font-family="system-ui, sans-serif" font-size="11" fill="{cor_sub}">'
+            f'{faixa} · nível {nivel_val}</text>'
+        )
+        # Mini barra
+        bx = pad_x + col * cw + 16
+        by = cy + 46
+        partes.append(
+            f'  <rect x="{bx}" y="{by}" width="{barra_larg}" height="8" rx="4" fill="{cor_borda}"/>'
+        )
+        partes.append(
+            f'  <rect x="{bx}" y="{by}" width="{preench}" height="8" rx="4" fill="{cor_barra}"/>'
+        )
+        # XP em texto
+        partes.append(
+            f'  <text x="{cx}" y="{cy + 68}" text-anchor="middle" '
+            f'font-family="system-ui, sans-serif" font-size="10" fill="{cor_sub}">'
+            f'XP: {xp:.1f}</text>'
+        )
+
+    partes.append("</svg>")
+    return "\n".join(partes) + "\n"
+
+
+# ---------------------------------------------------------------------------
+# Geração da seção de jogo em Markdown
+# ---------------------------------------------------------------------------
+
+def secao_jogo(areas: list[dict], conquistas: list[dict], faixas: list[dict], data_hoje: str) -> str:
+    """Gera o bloco Markdown entre os marcadores <!-- jogo:inicio --> e <!-- jogo:fim -->."""
+    ng = nivel_geral(areas)
+    xt = xp_total(areas)
+    linhas: list[str] = []
+
+    # Cabeçalho
+    linhas += [
+        "## 🎮 Painel de Progresso",
+        "",
+        LEGENDA_XP,
+        "",
+    ]
+
+    # Barra de nível geral (claro/escuro)
+    linhas += [
+        "### Nível geral",
+        "",
+        "<picture>",
+        '  <source media="(prefers-color-scheme: dark)" srcset="dist/jogo-barra-dark.svg">',
+        '  <img alt="Barra de progresso do nível geral" src="dist/jogo-barra-light.svg">',
+        "</picture>",
+        "",
+        f"**Nível {ng}/100** — XP total acumulado: {xt:.1f}",
+        "",
+    ]
+
+    # Quests por área
+    linhas += [
+        "### ⚔️ Quests por área",
+        "",
+        "| Área | Faixa | XP | Nível | Próxima missão |",
+        "|---|---|---:|---:|---|",
+    ]
+    for a in sorted(areas, key=lambda x: -x["construido"]):
+        xp   = a["construido"]
+        f    = faixa_xp(xp, faixas)
+        icone = _ICONES_AREA.get(a["nome"], "●")
+        linhas.append(
+            f"| {icone} {a['nome']} | {f} | {xp:.1f} | {a['nivel']} | {a['proximo']} |"
+        )
+    linhas.append("")
+
+    # Árvore de talentos (claro/escuro)
+    linhas += [
+        "### 🌳 Árvore de talentos",
+        "",
+        "<picture>",
+        '  <source media="(prefers-color-scheme: dark)" srcset="dist/jogo-arvore-dark.svg">',
+        '  <img alt="Árvore de talentos com 11 áreas mostrando nível e faixa de XP de cada uma" src="dist/jogo-arvore-light.svg">',
+        "</picture>",
+        "",
+    ]
+
+    # Conquistas
+    linhas += [
+        "### 🏆 Conquistas",
+        "",
+    ]
+    for c in conquistas:
+        if c["desbloqueada"]:
+            if c["prova"].startswith("http"):
+                prova_txt = f"[prova]({c['prova']})"
+            else:
+                prova_txt = f"prova: {c['prova']}"
+            linhas.append(f"- ✅ **{c['titulo']}** — {c['desc']} ({prova_txt})")
+        else:
+            linhas.append(f"- 🔒 **{c['titulo']}** — {c['desc']} *(bloqueado: sem prova)*")
+    linhas.append("")
+
+    # Rodapé com data
+    linhas += [
+        f"<sub>Gerado automaticamente em {data_hoje} · "
+        f"[como funciona](radar/radar.py)</sub>",
+        "",
+    ]
+
+    return "\n".join(linhas)
+
+
+def injetar_jogo_no_readme(caminho: Path, conteudo_jogo: str) -> None:
+    """Reescreve apenas a seção entre os marcadores no README, preservando o resto."""
+    texto = caminho.read_text(encoding="utf-8")
+
+    novo_bloco = f"{MARCADOR_INICIO}\n{conteudo_jogo}\n{MARCADOR_FIM}"
+
+    if MARCADOR_INICIO in texto and MARCADOR_FIM in texto:
+        # Substitui o que está entre (e incluindo) os marcadores
+        texto = _re.sub(
+            _re.escape(MARCADOR_INICIO) + r".*?" + _re.escape(MARCADOR_FIM),
+            novo_bloco,
+            texto,
+            flags=_re.DOTALL,
+        )
+    else:
+        # Primeira vez: acrescenta antes da última linha (ou no final)
+        texto = texto.rstrip("\n") + "\n\n" + novo_bloco + "\n"
+
+    caminho.write_text(texto, encoding="utf-8")
+
+
 def main() -> int:
-    cfg = tomllib.loads(CONFIG.read_text(encoding="utf-8"))
+    cfg   = tomllib.loads(CONFIG.read_text(encoding="utf-8"))
     repos = json.loads(Path(sys.argv[1]).read_text()) if len(sys.argv) > 1 else baixar_repos(cfg["usuario"])
-    areas = calcular(repos, cfg, datetime.now(timezone.utc))
+    agora = datetime.now(timezone.utc)
+    areas = calcular(repos, cfg, agora)
+
+    faixas     = cfg.get("faixa", [])
+    conquistas = avaliar_conquistas(cfg.get("conquista", []))
+
     (RAIZ / "dist").mkdir(exist_ok=True)
+
+    # SVGs do radar (já existentes)
     for nome, tema in TEMAS.items():
         (RAIZ / "dist" / f"radar-{nome}.svg").write_text(svg(areas, tema), encoding="utf-8")
+
+    # SVGs de gamificação (barra e árvore)
+    for nome, tema in TEMAS.items():
+        (RAIZ / "dist" / f"jogo-barra-{nome}.svg").write_text(
+            svg_barra(nivel_geral(areas), tema), encoding="utf-8"
+        )
+        (RAIZ / "dist" / f"jogo-arvore-{nome}.svg").write_text(
+            svg_arvore(areas, faixas, tema), encoding="utf-8"
+        )
+
+    # RADAR.md (já existente)
     (RAIZ / "RADAR.md").write_text(relatorio(areas, repos), encoding="utf-8")
+
+    # Seção de jogo no README.md
+    data_hoje = agora.date().isoformat()
+    conteudo_jogo = secao_jogo(areas, conquistas, faixas, data_hoje)
+    injetar_jogo_no_readme(RAIZ / "README.md", conteudo_jogo)
+
     print(json.dumps({a["nome"]: a["nivel"] for a in areas}, ensure_ascii=False))
     return 0
 
