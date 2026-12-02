@@ -107,16 +107,10 @@ O que sustenta o resto hoje, em repositórios privados:
 - **SOBER** — assistente pessoal e plataforma de agentes de IA, self-hosted: recebe pedidos por mensagem, executa com aprovação humana nas ações de risco e deixa trilha de auditoria.
 - **Harness pessoal de desenvolvimento** — regras, guardas e gates que governam agentes que escrevem código (Claude, Codex, Antigravity, Kiro). Cada falha encontrada vira guarda permanente, com um teste que prova que ela morde.
 
-```mermaid
-flowchart LR
-  P[Pedido] --> O[Coordenador]
-  O --> R{Ação de risco?}
-  R -- sim --> A[Aprovação humana]
-  R -- não --> E[Agente executa]
-  A --> E
-  E --> G[Gate: revisão de outro modelo + testes]
-  G --> T[(Trilha de auditoria)]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fluxo-dark.svg">
+  <img alt="Fluxo: um pedido chega ao coordenador; se a ação tem risco, espera aprovação humana; o agente executa; o gate faz testes e revisão por outro modelo; tudo fica na trilha de auditoria." src="assets/fluxo-light.svg">
+</picture>
 
 **LUDOC Academy** *(em breve)* — newsletter diária com a pesquisa do estado da arte em agentes de IA, com fontes datadas, e o que aprendemos construindo. A LUDOC de antes (orquestrador, acima) foi encerrada; a Academy é o que ficou dela: estudo público.
 
