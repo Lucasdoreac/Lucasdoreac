@@ -218,7 +218,6 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [horus-tabacaria](https://github.com/Lucasdoreac/horus-tabacaria)
 - [interfaces-usuario](https://github.com/Lucasdoreac/interfaces-usuario)
 - [learning-platform](https://github.com/Lucasdoreac/learning-platform)
-- [Lucasdoreac](https://github.com/Lucasdoreac/Lucasdoreac)
 - [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
 - [magia-negra-analysis](https://github.com/Lucasdoreac/magia-negra-analysis)
 - [meta-dev-harness](https://github.com/Lucasdoreac/meta-dev-harness)
