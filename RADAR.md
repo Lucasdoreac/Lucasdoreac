@@ -28,8 +28,8 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 ## Repositórios por área
 
 ### Frontend e acessibilidade (nível 94)
-- [teste-vocacional-computacao](https://github.com/Lucasdoreac/teste-vocacional-computacao)
 - [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
+- [teste-vocacional-computacao](https://github.com/Lucasdoreac/teste-vocacional-computacao)
 - [editorial](https://github.com/Lucasdoreac/editorial)
 - [interfaces-usuario](https://github.com/Lucasdoreac/interfaces-usuario)
 - [ASSASSINASSEMOS](https://github.com/Lucasdoreac/ASSASSINASSEMOS) · [site](https://lucasdoreac.github.io/ASSASSINASSEMOS/)
