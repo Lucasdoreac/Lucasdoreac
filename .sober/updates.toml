@@ -4,8 +4,24 @@ schema_version = 1
 name = "Lucasdoreac"
 authority = "owner"
 
-# Manifesto mínimo para o gate canônico da PR (o perfil ainda não adotou o harness inteiro).
-# Ver a skill personal-dev-harness e update_vanguard/gate.py.
+[policy]
+capability = "updates"
+version = 1
+enabled = true
+channel = "stable"
+auto_merge_risks = []
+auto_deploy_risks = []
+
+[policy.limits]
+max_concurrent_jobs = 1
+max_changed_packages = 10
+max_daily_jobs = 3
+
+[adapters]
+python = "uv"
+build_system = "pending"
+containers = "pending"
+system_packages = "pending"
 
 [gates]
 # Suíte offline do radar e do README gamificado: ambiente efêmero, sem .venv (que não vai para o git).
@@ -18,3 +34,11 @@ merge = ["gh", "pr", "merge", "{pr}", "--squash", "--match-head-commit", "{head_
 recover = []
 env = {}
 timeout_seconds = 1800
+
+[execution]
+adapter = "pending"
+
+[deployment]
+probes = []
+rollback = ""
+production_enabled = false
