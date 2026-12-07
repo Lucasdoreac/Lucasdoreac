@@ -115,8 +115,8 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [claude-mcp-toolkit](https://github.com/Lucasdoreac/claude-mcp-toolkit)
 
 ### Dados, PLN e IA clássica (nível 70)
-- [filtro-spam-lfa](https://github.com/Lucasdoreac/filtro-spam-lfa)
 - [reddit-language-analysis](https://github.com/Lucasdoreac/reddit-language-analysis)
+- [filtro-spam-lfa](https://github.com/Lucasdoreac/filtro-spam-lfa)
 - [magia-negra-analysis](https://github.com/Lucasdoreac/magia-negra-analysis)
 - [Alfabetiza-o-Emocional-em-Lares-Tradicionais](https://github.com/Lucasdoreac/Alfabetiza-o-Emocional-em-Lares-Tradicionais)
 - [marketplace-conectores](https://github.com/Lucasdoreac/marketplace-conectores)
