@@ -140,3 +140,50 @@ Aberto a conversa com quem é **trabalhador** e quer entender o que a IA está f
 Abra uma [issue](https://github.com/Lucasdoreac/Lucasdoreac/issues) ou me chame no LinkedIn.
 
 > Transparência é soberania. Um trabalhador que aprende a programar tem o dever de usar isso para empoderar outros trabalhadores — não para substituí-los.
+
+<!-- jogo:inicio -->
+## 🎮 Painel de Progresso
+
+⚠️ **XP conta projetos públicos; não é nota de habilidade.** Projetos privados (SOBER, harness) ficam fora desta contagem.
+
+### Nível geral
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/jogo-barra-dark.svg">
+  <img alt="Barra de progresso do nível geral" src="dist/jogo-barra-light.svg">
+</picture>
+
+**Nível 53/100** — XP total acumulado: 331.4
+
+### ⚔️ Quests por área
+
+| Área | Faixa | XP | Nível | Próxima missão |
+|---|---|---:|---:|---|
+| 🎨 Frontend e acessibilidade | Mestre | 81.3 | 93 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
+| ⚙️ Engenharia de software | Mestre | 76.6 | 92 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
+| 🌱 Tecnologia social e pesquisa | Especialista | 30.8 | 64 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
+| 📊 Dados, PLN e IA clássica | Especialista | 30.5 | 64 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
+| 🎮 Computação gráfica e jogos | Especialista | 26.7 | 59 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
+| 💼 Produto e negócio | Especialista | 24.2 | 55 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
+| 🤖 Agentes e orquestração | Especialista | 23.7 | 55 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
+| 🧪 Verificação e avaliação | Artesão | 13.2 | 36 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
+| 🧠 Deep learning e modelos | Artesão | 11.2 | 31 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
+| 🏗️ Infraestrutura e DevOps | Artesão | 8.0 | 23 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
+| 🔒 Segurança | Aprendiz | 5.2 | 16 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
+
+### 🌳 Árvore de talentos
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/jogo-arvore-dark.svg">
+  <img alt="Árvore de talentos com 11 áreas mostrando nível e faixa de XP de cada uma" src="dist/jogo-arvore-light.svg">
+</picture>
+
+### 🏆 Conquistas
+
+- 🔒 **Primeiro gate verde** — Uma pull request passou em todos os testes automatizados no harness. *(bloqueado: sem prova)*
+- ✅ **Primeiro servidor MCP público** — O blackboard-mcp está publicado e acessível no GitHub. ([prova](https://github.com/Lucasdoreac/blackboard-mcp))
+- ✅ **Primeira página publicada** — Uma página pessoal está no ar via GitHub Pages. ([prova](https://lucasdoreac.github.io))
+
+<sub>Gerado automaticamente em 2026-12-02 · [como funciona](radar/radar.py)</sub>
+
+<!-- jogo:fim -->

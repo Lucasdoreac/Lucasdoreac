@@ -59,6 +59,49 @@ nome = "Tecnologia social e pesquisa"
 chaves = ["racismo", "magia-negra", "reddit", "guia", "teste-vocacional", "autoavaliacao", "autossabotagem", "neurodiverg", "cannabis", "guerra-cultural", "perspectiva", "alfabetiza", "ecogov", "dnp", "terminal", "estagio", "alternativas", "psicoeduc"]
 proximo = "Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou."
 
+# Faixas de nível por XP (pontos construído acumulados na área).
+# O XP de uma área é o total de pontos construídos (campo "construido" no calcular()).
+# "xp_min" é o mínimo de XP para entrar na faixa; "nome" é o título da faixa.
+[[faixa]]
+xp_min = 0
+nome    = "Recruta"
+
+[[faixa]]
+xp_min = 3
+nome    = "Aprendiz"
+
+[[faixa]]
+xp_min = 8
+nome    = "Artesão"
+
+[[faixa]]
+xp_min = 18
+nome    = "Especialista"
+
+[[faixa]]
+xp_min = 35
+nome    = "Mestre"
+
+# Conquistas por marco real. Campo "prova": URL ou data ISO que comprova.
+# Sem prova → aparece bloqueado no README. Nunca inventado.
+[[conquista]]
+id     = "gate_verde"
+titulo = "Primeiro gate verde"
+desc   = "Uma pull request passou em todos os testes automatizados no harness."
+prova  = ""
+
+[[conquista]]
+id     = "mcp_publico"
+titulo = "Primeiro servidor MCP público"
+desc   = "O blackboard-mcp está publicado e acessível no GitHub."
+prova  = "https://github.com/Lucasdoreac/blackboard-mcp"
+
+[[conquista]]
+id     = "pagina_publicada"
+titulo = "Primeira página publicada"
+desc   = "Uma página pessoal está no ar via GitHub Pages."
+prova  = "https://lucasdoreac.github.io"
+
 # Correções manuais: nome do repositório -> áreas (substitui a classificação automática).
 [ajustes]
 "Lucasdoreac" = []
