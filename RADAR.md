@@ -19,8 +19,8 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 | Verificação e avaliação | 36 | 48 | 4 | 4 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
 | Agentes e orquestração | 59 | 87 | 11 | 22 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
 | Computação gráfica e jogos | 59 | 69 | 10 | 5 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
-| Produto e negócio | 59 | 61 | 9 | 1 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
-| Dados, PLN e IA clássica | 69 | 83 | 12 | 10 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
+| Produto e negócio | 59 | 62 | 9 | 1 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
+| Dados, PLN e IA clássica | 70 | 83 | 12 | 10 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
 | Tecnologia social e pesquisa | 75 | 75 | 14 | 0 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
 | Engenharia de software | 93 | 95 | 30 | 7 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
 | Frontend e acessibilidade | 94 | 95 | 35 | 4 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
@@ -29,8 +29,8 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 
 ### Frontend e acessibilidade (nível 94)
 - [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
-- [teste-vocacional-computacao](https://github.com/Lucasdoreac/teste-vocacional-computacao)
 - [editorial](https://github.com/Lucasdoreac/editorial)
+- [teste-vocacional-computacao](https://github.com/Lucasdoreac/teste-vocacional-computacao)
 - [interfaces-usuario](https://github.com/Lucasdoreac/interfaces-usuario)
 - [ASSASSINASSEMOS](https://github.com/Lucasdoreac/ASSASSINASSEMOS) · [site](https://lucasdoreac.github.io/ASSASSINASSEMOS/)
 - [gemini-web-mcp](https://github.com/Lucasdoreac/gemini-web-mcp)
@@ -99,14 +99,14 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - Estudando: [anthropic-quickstarts](https://github.com/Lucasdoreac/anthropic-quickstarts), [godot-mcp](https://github.com/Lucasdoreac/godot-mcp), [LUDOC-s-gemini-mcp-tool](https://github.com/Lucasdoreac/LUDOC-s-gemini-mcp-tool), [medo-delirio-api](https://github.com/Lucasdoreac/medo-delirio-api), [POO_python-orientacao-a-objetos](https://github.com/Lucasdoreac/POO_python-orientacao-a-objetos), [public-apis](https://github.com/Lucasdoreac/public-apis), [three.ws](https://github.com/Lucasdoreac/three.ws)
 
 ### Tecnologia social e pesquisa (nível 75)
-- [autoavaliacao-autossabotagem](https://github.com/Lucasdoreac/autoavaliacao-autossabotagem)
-- [Question-rio-de-Perspectiva](https://github.com/Lucasdoreac/Question-rio-de-Perspectiva)
-- [guia-financeiro-etico-computacao](https://github.com/Lucasdoreac/guia-financeiro-etico-computacao)
-- [guia-cultivo-cannabis](https://github.com/Lucasdoreac/guia-cultivo-cannabis)
-- [neurodivergencia-diagnostico-tardio](https://github.com/Lucasdoreac/neurodivergencia-diagnostico-tardio)
-- [Alfabetiza-o-Emocional-em-Lares-Tradicionais](https://github.com/Lucasdoreac/Alfabetiza-o-Emocional-em-Lares-Tradicionais)
 - [reddit-language-analysis](https://github.com/Lucasdoreac/reddit-language-analysis)
 - [alternativas-software-ptbr](https://github.com/Lucasdoreac/alternativas-software-ptbr)
+- [neurodivergencia-diagnostico-tardio](https://github.com/Lucasdoreac/neurodivergencia-diagnostico-tardio)
+- [Alfabetiza-o-Emocional-em-Lares-Tradicionais](https://github.com/Lucasdoreac/Alfabetiza-o-Emocional-em-Lares-Tradicionais)
+- [autoavaliacao-autossabotagem](https://github.com/Lucasdoreac/autoavaliacao-autossabotagem)
+- [guia-financeiro-etico-computacao](https://github.com/Lucasdoreac/guia-financeiro-etico-computacao)
+- [guia-cultivo-cannabis](https://github.com/Lucasdoreac/guia-cultivo-cannabis)
+- [Question-rio-de-Perspectiva](https://github.com/Lucasdoreac/Question-rio-de-Perspectiva)
 - [estagio-publico](https://github.com/Lucasdoreac/estagio-publico)
 - [EcoGov](https://github.com/Lucasdoreac/EcoGov)
 - [o-terminal](https://github.com/Lucasdoreac/o-terminal)
@@ -114,13 +114,13 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [guia-definitivo-redes](https://github.com/Lucasdoreac/guia-definitivo-redes)
 - [claude-mcp-toolkit](https://github.com/Lucasdoreac/claude-mcp-toolkit)
 
-### Dados, PLN e IA clássica (nível 69)
-- [Alfabetiza-o-Emocional-em-Lares-Tradicionais](https://github.com/Lucasdoreac/Alfabetiza-o-Emocional-em-Lares-Tradicionais)
+### Dados, PLN e IA clássica (nível 70)
+- [filtro-spam-lfa](https://github.com/Lucasdoreac/filtro-spam-lfa)
 - [reddit-language-analysis](https://github.com/Lucasdoreac/reddit-language-analysis)
 - [magia-negra-analysis](https://github.com/Lucasdoreac/magia-negra-analysis)
+- [Alfabetiza-o-Emocional-em-Lares-Tradicionais](https://github.com/Lucasdoreac/Alfabetiza-o-Emocional-em-Lares-Tradicionais)
 - [marketplace-conectores](https://github.com/Lucasdoreac/marketplace-conectores)
 - [reservas-analise-publica](https://github.com/Lucasdoreac/reservas-analise-publica)
-- [filtro-spam-lfa](https://github.com/Lucasdoreac/filtro-spam-lfa)
 - [video-lfa](https://github.com/Lucasdoreac/video-lfa)
 - [triagem-mensagens-lfa](https://github.com/Lucasdoreac/triagem-mensagens-lfa)
 - [teachers-allocation](https://github.com/Lucasdoreac/teachers-allocation)
@@ -169,8 +169,8 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - Estudando: [sure](https://github.com/Lucasdoreac/sure)
 
 ### Verificação e avaliação (nível 36)
-- [supreme-test-framework](https://github.com/Lucasdoreac/supreme-test-framework)
 - [filtro-spam-lfa](https://github.com/Lucasdoreac/filtro-spam-lfa)
+- [supreme-test-framework](https://github.com/Lucasdoreac/supreme-test-framework)
 - [hako-labs-addons](https://github.com/Lucasdoreac/hako-labs-addons)
 - [test-auto-ai](https://github.com/Lucasdoreac/test-auto-ai)
 - Estudando: [DeepInfer](https://github.com/Lucasdoreac/DeepInfer), [Fabric](https://github.com/Lucasdoreac/Fabric), [Ludoc-s-OmniRoute](https://github.com/Lucasdoreac/Ludoc-s-OmniRoute), [superpowers](https://github.com/Lucasdoreac/superpowers)
