@@ -13,12 +13,12 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 
 | Área | Nível | Com estudo | Construídos | Estudando | Próximo projeto que sobe esta área |
 |---|---:|---:|---:|---:|---|
-| Segurança | 24 | 24 | 3 | 0 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
+| Segurança | 24 | 28 | 3 | 1 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
 | Deep learning e modelos | 31 | 57 | 5 | 9 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
 | Infraestrutura e DevOps | 31 | 34 | 4 | 1 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
-| Verificação e avaliação | 36 | 48 | 4 | 4 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
+| Verificação e avaliação | 36 | 51 | 4 | 5 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
 | Agentes e orquestração | 59 | 87 | 11 | 22 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
-| Computação gráfica e jogos | 59 | 69 | 10 | 5 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
+| Computação gráfica e jogos | 59 | 71 | 10 | 6 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
 | Produto e negócio | 59 | 62 | 9 | 1 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
 | Dados, PLN e IA clássica | 70 | 83 | 12 | 10 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
 | Tecnologia social e pesquisa | 75 | 75 | 14 | 0 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
@@ -154,7 +154,7 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [projeto-final](https://github.com/Lucasdoreac/projeto-final)
 - [MeusApps](https://github.com/Lucasdoreac/MeusApps)
 - [minecraft-crossplay-lan](https://github.com/Lucasdoreac/minecraft-crossplay-lan)
-- Estudando: [data_meme_bolsonaro](https://github.com/Lucasdoreac/data_meme_bolsonaro), [godot-mcp](https://github.com/Lucasdoreac/godot-mcp), [MeltyTool](https://github.com/Lucasdoreac/MeltyTool), [three.ws](https://github.com/Lucasdoreac/three.ws), [vtracer](https://github.com/Lucasdoreac/vtracer)
+- Estudando: [data_meme_bolsonaro](https://github.com/Lucasdoreac/data_meme_bolsonaro), [godot-mcp](https://github.com/Lucasdoreac/godot-mcp), [MeltyTool](https://github.com/Lucasdoreac/MeltyTool), [three.ws](https://github.com/Lucasdoreac/three.ws), [USB-LiDAR-VL53L9](https://github.com/Lucasdoreac/USB-LiDAR-VL53L9), [vtracer](https://github.com/Lucasdoreac/vtracer)
 
 ### Produto e negócio (nível 59)
 - [editorial](https://github.com/Lucasdoreac/editorial)
@@ -173,7 +173,7 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [supreme-test-framework](https://github.com/Lucasdoreac/supreme-test-framework)
 - [hako-labs-addons](https://github.com/Lucasdoreac/hako-labs-addons)
 - [test-auto-ai](https://github.com/Lucasdoreac/test-auto-ai)
-- Estudando: [DeepInfer](https://github.com/Lucasdoreac/DeepInfer), [Fabric](https://github.com/Lucasdoreac/Fabric), [Ludoc-s-OmniRoute](https://github.com/Lucasdoreac/Ludoc-s-OmniRoute), [superpowers](https://github.com/Lucasdoreac/superpowers)
+- Estudando: [Cairn-Pentest](https://github.com/Lucasdoreac/Cairn-Pentest), [DeepInfer](https://github.com/Lucasdoreac/DeepInfer), [Fabric](https://github.com/Lucasdoreac/Fabric), [Ludoc-s-OmniRoute](https://github.com/Lucasdoreac/Ludoc-s-OmniRoute), [superpowers](https://github.com/Lucasdoreac/superpowers)
 
 ### Deep learning e modelos (nível 31)
 - [squad6-labtech-documentacao](https://github.com/Lucasdoreac/squad6-labtech-documentacao)
@@ -194,6 +194,7 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [meta-dev-harness](https://github.com/Lucasdoreac/meta-dev-harness)
 - [triagem-mensagens-lfa](https://github.com/Lucasdoreac/triagem-mensagens-lfa)
 - [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
+- Estudando: [Cairn-Pentest](https://github.com/Lucasdoreac/Cairn-Pentest)
 
 ## Candidatos a página publicada (tem front e ainda não tem site)
 
