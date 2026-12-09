@@ -14,9 +14,9 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 | Área | Nível | Com estudo | Construídos | Estudando | Próximo projeto que sobe esta área |
 |---|---:|---:|---:|---:|---|
 | Segurança | 24 | 28 | 3 | 1 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
-| Deep learning e modelos | 31 | 57 | 5 | 9 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
+| Deep learning e modelos | 31 | 60 | 5 | 10 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
 | Infraestrutura e DevOps | 31 | 34 | 4 | 1 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
-| Verificação e avaliação | 36 | 51 | 4 | 5 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
+| Verificação e avaliação | 36 | 54 | 4 | 6 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
 | Agentes e orquestração | 59 | 87 | 11 | 22 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
 | Computação gráfica e jogos | 59 | 71 | 10 | 6 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
 | Produto e negócio | 59 | 62 | 9 | 1 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
@@ -173,7 +173,7 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [supreme-test-framework](https://github.com/Lucasdoreac/supreme-test-framework)
 - [hako-labs-addons](https://github.com/Lucasdoreac/hako-labs-addons)
 - [test-auto-ai](https://github.com/Lucasdoreac/test-auto-ai)
-- Estudando: [Cairn-Pentest](https://github.com/Lucasdoreac/Cairn-Pentest), [DeepInfer](https://github.com/Lucasdoreac/DeepInfer), [Fabric](https://github.com/Lucasdoreac/Fabric), [Ludoc-s-OmniRoute](https://github.com/Lucasdoreac/Ludoc-s-OmniRoute), [superpowers](https://github.com/Lucasdoreac/superpowers)
+- Estudando: [ARTEX](https://github.com/Lucasdoreac/ARTEX), [Cairn-Pentest](https://github.com/Lucasdoreac/Cairn-Pentest), [DeepInfer](https://github.com/Lucasdoreac/DeepInfer), [Fabric](https://github.com/Lucasdoreac/Fabric), [Ludoc-s-OmniRoute](https://github.com/Lucasdoreac/Ludoc-s-OmniRoute), [superpowers](https://github.com/Lucasdoreac/superpowers)
 
 ### Deep learning e modelos (nível 31)
 - [squad6-labtech-documentacao](https://github.com/Lucasdoreac/squad6-labtech-documentacao)
@@ -181,7 +181,7 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [python-ai-image-env](https://github.com/Lucasdoreac/python-ai-image-env)
 - [php-mcp-protocol-server](https://github.com/Lucasdoreac/php-mcp-protocol-server)
 - [fundamentos-uml](https://github.com/Lucasdoreac/fundamentos-uml)
-- Estudando: [DeepInfer](https://github.com/Lucasdoreac/DeepInfer), [elephant-goldfish-model](https://github.com/Lucasdoreac/elephant-goldfish-model), [Ludoc-s-OmniRoute](https://github.com/Lucasdoreac/Ludoc-s-OmniRoute), [LUDOCs-autoresearch](https://github.com/Lucasdoreac/LUDOCs-autoresearch), [Retrieval-based-Voice-Conversion-WebUI](https://github.com/Lucasdoreac/Retrieval-based-Voice-Conversion-WebUI), [StyleTTS2](https://github.com/Lucasdoreac/StyleTTS2), [terrain-diffusion](https://github.com/Lucasdoreac/terrain-diffusion), [trabalho-academico-limarka](https://github.com/Lucasdoreac/trabalho-academico-limarka), [TTS](https://github.com/Lucasdoreac/TTS)
+- Estudando: [ARTEX](https://github.com/Lucasdoreac/ARTEX), [DeepInfer](https://github.com/Lucasdoreac/DeepInfer), [elephant-goldfish-model](https://github.com/Lucasdoreac/elephant-goldfish-model), [Ludoc-s-OmniRoute](https://github.com/Lucasdoreac/Ludoc-s-OmniRoute), [LUDOCs-autoresearch](https://github.com/Lucasdoreac/LUDOCs-autoresearch), [Retrieval-based-Voice-Conversion-WebUI](https://github.com/Lucasdoreac/Retrieval-based-Voice-Conversion-WebUI), [StyleTTS2](https://github.com/Lucasdoreac/StyleTTS2), [terrain-diffusion](https://github.com/Lucasdoreac/terrain-diffusion), [trabalho-academico-limarka](https://github.com/Lucasdoreac/trabalho-academico-limarka), [TTS](https://github.com/Lucasdoreac/TTS)
 
 ### Infraestrutura e DevOps (nível 31)
 - [meta-dev-harness](https://github.com/Lucasdoreac/meta-dev-harness)
