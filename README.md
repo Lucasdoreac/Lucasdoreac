@@ -153,14 +153,14 @@ Abra uma [issue](https://github.com/Lucasdoreac/Lucasdoreac/issues) ou me chame 
   <img alt="Barra de progresso do nível geral" src="dist/jogo-barra-light.svg">
 </picture>
 
-**Nível 57/100** — XP total acumulado: 365.6
+**Nível 57/100** — XP total acumulado: 366.6
 
 ### ⚔️ Quests por área
 
 | Área | Faixa | XP | Nível | Próxima missão |
 |---|---|---:|---:|---|
 | 🎨 Frontend e acessibilidade | Mestre | 84.4 | 94 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
-| ⚙️ Engenharia de software | Mestre | 79.7 | 93 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
+| ⚙️ Engenharia de software | Mestre | 80.7 | 93 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
 | 🌱 Tecnologia social e pesquisa | Mestre | 41.9 | 75 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
 | 📊 Dados, PLN e IA clássica | Mestre | 35.6 | 70 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
 | 🤖 Agentes e orquestração | Especialista | 26.8 | 59 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
@@ -184,6 +184,6 @@ Abra uma [issue](https://github.com/Lucasdoreac/Lucasdoreac/issues) ou me chame 
 - ✅ **Primeiro servidor MCP público** — O blackboard-mcp está publicado e acessível no GitHub. ([prova](https://github.com/Lucasdoreac/blackboard-mcp))
 - ✅ **Primeira página publicada** — Uma página pessoal está no ar via GitHub Pages. ([prova](https://lucasdoreac.github.io))
 
-<sub>Gerado automaticamente em 2026-12-09 · [como funciona](radar/radar.py)</sub>
+<sub>Gerado automaticamente em 2026-12-10 · [como funciona](radar/radar.py)</sub>
 
 <!-- jogo:fim -->
