@@ -13,25 +13,59 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 
 | Área | Nível | Com estudo | Construídos | Estudando | Próximo projeto que sobe esta área |
 |---|---:|---:|---:|---:|---|
-| Segurança | 24 | 28 | 3 | 1 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
 | Deep learning e modelos | 31 | 60 | 5 | 10 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
 | Infraestrutura e DevOps | 31 | 34 | 4 | 1 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
 | Verificação e avaliação | 36 | 54 | 4 | 6 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
-| Agentes e orquestração | 59 | 87 | 11 | 22 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
-| Computação gráfica e jogos | 59 | 71 | 10 | 6 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
+| Segurança | 40 | 43 | 5 | 1 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
+| Computação gráfica e jogos | 59 | 73 | 10 | 7 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
 | Produto e negócio | 59 | 62 | 9 | 1 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
+| Agentes e orquestração | 64 | 88 | 12 | 22 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
 | Dados, PLN e IA clássica | 70 | 83 | 12 | 10 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
-| Tecnologia social e pesquisa | 75 | 75 | 14 | 0 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
-| Engenharia de software | 93 | 95 | 30 | 7 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
+| Tecnologia social e pesquisa | 76 | 76 | 14 | 0 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
+| Engenharia de software | 94 | 96 | 31 | 7 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
 | Frontend e acessibilidade | 94 | 95 | 35 | 4 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
 
 ## Repositórios por área
 
+### Engenharia de software (nível 94)
+- [crivo-ia](https://github.com/Lucasdoreac/crivo-ia) · [site](https://lucasdoreac.github.io/crivo-ia/)
+- [skill-creator](https://github.com/Lucasdoreac/skill-creator)
+- [blackboard-mcp](https://github.com/Lucasdoreac/blackboard-mcp)
+- [squad6-labtech-documentacao](https://github.com/Lucasdoreac/squad6-labtech-documentacao)
+- [meta-dev-harness](https://github.com/Lucasdoreac/meta-dev-harness)
+- [github-achievements-lab](https://github.com/Lucasdoreac/github-achievements-lab)
+- [reservas-analise-publica](https://github.com/Lucasdoreac/reservas-analise-publica)
+- [python-services](https://github.com/Lucasdoreac/python-services)
+- [supreme-test-framework](https://github.com/Lucasdoreac/supreme-test-framework)
+- [labtech-reservas](https://github.com/Lucasdoreac/labtech-reservas)
+- [shared-resources](https://github.com/Lucasdoreac/shared-resources)
+- [dev-local](https://github.com/Lucasdoreac/dev-local)
+- [teachers-allocation](https://github.com/Lucasdoreac/teachers-allocation)
+- [squad3-reserva-salas](https://github.com/Lucasdoreac/squad3-reserva-salas)
+- [udf-computacao-noturno-diario](https://github.com/Lucasdoreac/udf-computacao-noturno-diario)
+- [poo-conceitos-fundamentais](https://github.com/Lucasdoreac/poo-conceitos-fundamentais)
+- [portfolio-lucas-cardoso](https://github.com/Lucasdoreac/portfolio-lucas-cardoso)
+- [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
+- [moss-tts-kokoro-ptbr-dora](https://github.com/Lucasdoreac/moss-tts-kokoro-ptbr-dora)
+- [minecraft-crossplay-lan](https://github.com/Lucasdoreac/minecraft-crossplay-lan)
+- [mutuapix-n8n](https://github.com/Lucasdoreac/mutuapix-n8n)
+- [mutuapix-admin](https://github.com/Lucasdoreac/mutuapix-admin)
+- [BIBLIOTECA-A1](https://github.com/Lucasdoreac/BIBLIOTECA-A1)
+- [ai-quality-assurance-cpbr2025](https://github.com/Lucasdoreac/ai-quality-assurance-cpbr2025)
+- [cp](https://github.com/Lucasdoreac/cp)
+- [documentacao-4.0-campus-party-2025](https://github.com/Lucasdoreac/documentacao-4.0-campus-party-2025) · [site](https://lucasdoreac.github.io/documentacao-4.0-campus-party-2025/)
+- [php-mcp-protocol-server](https://github.com/Lucasdoreac/php-mcp-protocol-server)
+- [EstruturasDeDados](https://github.com/Lucasdoreac/EstruturasDeDados)
+- [programacao-orientada-objetos](https://github.com/Lucasdoreac/programacao-orientada-objetos)
+- [sonhos-magicos-poo](https://github.com/Lucasdoreac/sonhos-magicos-poo)
+- [tcc-limark](https://github.com/Lucasdoreac/tcc-limark)
+- Estudando: [anthropic-quickstarts](https://github.com/Lucasdoreac/anthropic-quickstarts), [godot-mcp](https://github.com/Lucasdoreac/godot-mcp), [LUDOC-s-gemini-mcp-tool](https://github.com/Lucasdoreac/LUDOC-s-gemini-mcp-tool), [medo-delirio-api](https://github.com/Lucasdoreac/medo-delirio-api), [POO_python-orientacao-a-objetos](https://github.com/Lucasdoreac/POO_python-orientacao-a-objetos), [public-apis](https://github.com/Lucasdoreac/public-apis), [three.ws](https://github.com/Lucasdoreac/three.ws)
+
 ### Frontend e acessibilidade (nível 94)
-- [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
 - [teste-vocacional-computacao](https://github.com/Lucasdoreac/teste-vocacional-computacao)
-- [interfaces-usuario](https://github.com/Lucasdoreac/interfaces-usuario)
+- [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
 - [editorial](https://github.com/Lucasdoreac/editorial)
+- [interfaces-usuario](https://github.com/Lucasdoreac/interfaces-usuario)
 - [ASSASSINASSEMOS](https://github.com/Lucasdoreac/ASSASSINASSEMOS) · [site](https://lucasdoreac.github.io/ASSASSINASSEMOS/)
 - [gemini-web-mcp](https://github.com/Lucasdoreac/gemini-web-mcp)
 - [itch-html5-publishing-skill](https://github.com/Lucasdoreac/itch-html5-publishing-skill)
@@ -65,48 +99,15 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [fullstack-progress-tracker](https://github.com/Lucasdoreac/fullstack-progress-tracker)
 - Estudando: [ladderly-3](https://github.com/Lucasdoreac/ladderly-3), [nlm](https://github.com/Lucasdoreac/nlm), [Retrieval-based-Voice-Conversion-WebUI](https://github.com/Lucasdoreac/Retrieval-based-Voice-Conversion-WebUI), [three.ws](https://github.com/Lucasdoreac/three.ws)
 
-### Engenharia de software (nível 93)
-- [skill-creator](https://github.com/Lucasdoreac/skill-creator)
-- [blackboard-mcp](https://github.com/Lucasdoreac/blackboard-mcp)
-- [squad6-labtech-documentacao](https://github.com/Lucasdoreac/squad6-labtech-documentacao)
-- [meta-dev-harness](https://github.com/Lucasdoreac/meta-dev-harness)
-- [github-achievements-lab](https://github.com/Lucasdoreac/github-achievements-lab)
-- [reservas-analise-publica](https://github.com/Lucasdoreac/reservas-analise-publica)
-- [python-services](https://github.com/Lucasdoreac/python-services)
-- [supreme-test-framework](https://github.com/Lucasdoreac/supreme-test-framework)
-- [labtech-reservas](https://github.com/Lucasdoreac/labtech-reservas)
-- [shared-resources](https://github.com/Lucasdoreac/shared-resources)
-- [dev-local](https://github.com/Lucasdoreac/dev-local)
-- [teachers-allocation](https://github.com/Lucasdoreac/teachers-allocation)
-- [squad3-reserva-salas](https://github.com/Lucasdoreac/squad3-reserva-salas)
-- [udf-computacao-noturno-diario](https://github.com/Lucasdoreac/udf-computacao-noturno-diario)
-- [poo-conceitos-fundamentais](https://github.com/Lucasdoreac/poo-conceitos-fundamentais)
-- [portfolio-lucas-cardoso](https://github.com/Lucasdoreac/portfolio-lucas-cardoso)
-- [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
-- [moss-tts-kokoro-ptbr-dora](https://github.com/Lucasdoreac/moss-tts-kokoro-ptbr-dora)
-- [minecraft-crossplay-lan](https://github.com/Lucasdoreac/minecraft-crossplay-lan)
-- [mutuapix-n8n](https://github.com/Lucasdoreac/mutuapix-n8n)
-- [mutuapix-admin](https://github.com/Lucasdoreac/mutuapix-admin)
-- [BIBLIOTECA-A1](https://github.com/Lucasdoreac/BIBLIOTECA-A1)
-- [ai-quality-assurance-cpbr2025](https://github.com/Lucasdoreac/ai-quality-assurance-cpbr2025)
-- [cp](https://github.com/Lucasdoreac/cp)
-- [documentacao-4.0-campus-party-2025](https://github.com/Lucasdoreac/documentacao-4.0-campus-party-2025) · [site](https://lucasdoreac.github.io/documentacao-4.0-campus-party-2025/)
-- [php-mcp-protocol-server](https://github.com/Lucasdoreac/php-mcp-protocol-server)
-- [EstruturasDeDados](https://github.com/Lucasdoreac/EstruturasDeDados)
-- [programacao-orientada-objetos](https://github.com/Lucasdoreac/programacao-orientada-objetos)
-- [sonhos-magicos-poo](https://github.com/Lucasdoreac/sonhos-magicos-poo)
-- [tcc-limark](https://github.com/Lucasdoreac/tcc-limark)
-- Estudando: [anthropic-quickstarts](https://github.com/Lucasdoreac/anthropic-quickstarts), [godot-mcp](https://github.com/Lucasdoreac/godot-mcp), [LUDOC-s-gemini-mcp-tool](https://github.com/Lucasdoreac/LUDOC-s-gemini-mcp-tool), [medo-delirio-api](https://github.com/Lucasdoreac/medo-delirio-api), [POO_python-orientacao-a-objetos](https://github.com/Lucasdoreac/POO_python-orientacao-a-objetos), [public-apis](https://github.com/Lucasdoreac/public-apis), [three.ws](https://github.com/Lucasdoreac/three.ws)
-
-### Tecnologia social e pesquisa (nível 75)
+### Tecnologia social e pesquisa (nível 76)
+- [reddit-language-analysis](https://github.com/Lucasdoreac/reddit-language-analysis)
+- [neurodivergencia-diagnostico-tardio](https://github.com/Lucasdoreac/neurodivergencia-diagnostico-tardio)
 - [guia-financeiro-etico-computacao](https://github.com/Lucasdoreac/guia-financeiro-etico-computacao)
 - [guia-cultivo-cannabis](https://github.com/Lucasdoreac/guia-cultivo-cannabis)
-- [Alfabetiza-o-Emocional-em-Lares-Tradicionais](https://github.com/Lucasdoreac/Alfabetiza-o-Emocional-em-Lares-Tradicionais)
-- [reddit-language-analysis](https://github.com/Lucasdoreac/reddit-language-analysis)
-- [alternativas-software-ptbr](https://github.com/Lucasdoreac/alternativas-software-ptbr)
-- [neurodivergencia-diagnostico-tardio](https://github.com/Lucasdoreac/neurodivergencia-diagnostico-tardio)
 - [autoavaliacao-autossabotagem](https://github.com/Lucasdoreac/autoavaliacao-autossabotagem)
 - [Question-rio-de-Perspectiva](https://github.com/Lucasdoreac/Question-rio-de-Perspectiva)
+- [Alfabetiza-o-Emocional-em-Lares-Tradicionais](https://github.com/Lucasdoreac/Alfabetiza-o-Emocional-em-Lares-Tradicionais)
+- [alternativas-software-ptbr](https://github.com/Lucasdoreac/alternativas-software-ptbr)
 - [estagio-publico](https://github.com/Lucasdoreac/estagio-publico)
 - [EcoGov](https://github.com/Lucasdoreac/EcoGov)
 - [o-terminal](https://github.com/Lucasdoreac/o-terminal)
@@ -115,9 +116,9 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [claude-mcp-toolkit](https://github.com/Lucasdoreac/claude-mcp-toolkit)
 
 ### Dados, PLN e IA clássica (nível 70)
+- [reddit-language-analysis](https://github.com/Lucasdoreac/reddit-language-analysis)
 - [magia-negra-analysis](https://github.com/Lucasdoreac/magia-negra-analysis)
 - [Alfabetiza-o-Emocional-em-Lares-Tradicionais](https://github.com/Lucasdoreac/Alfabetiza-o-Emocional-em-Lares-Tradicionais)
-- [reddit-language-analysis](https://github.com/Lucasdoreac/reddit-language-analysis)
 - [filtro-spam-lfa](https://github.com/Lucasdoreac/filtro-spam-lfa)
 - [marketplace-conectores](https://github.com/Lucasdoreac/marketplace-conectores)
 - [reservas-analise-publica](https://github.com/Lucasdoreac/reservas-analise-publica)
@@ -129,7 +130,8 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [fundamentos-uml](https://github.com/Lucasdoreac/fundamentos-uml)
 - Estudando: [anthropic-cookbook](https://github.com/Lucasdoreac/anthropic-cookbook), [data_meme_bolsonaro](https://github.com/Lucasdoreac/data_meme_bolsonaro), [InteligenciaArtificial_LinguagensFormais_Automatos](https://github.com/Lucasdoreac/InteligenciaArtificial_LinguagensFormais_Automatos), [LFA-1](https://github.com/Lucasdoreac/LFA-1), [LUDOC-s-gemini-mcp-tool](https://github.com/Lucasdoreac/LUDOC-s-gemini-mcp-tool), [LUDOCs-claude-code-analysis](https://github.com/Lucasdoreac/LUDOCs-claude-code-analysis), [nlm](https://github.com/Lucasdoreac/nlm), [RAG-TCC](https://github.com/Lucasdoreac/RAG-TCC), [Retrieval-based-Voice-Conversion-WebUI](https://github.com/Lucasdoreac/Retrieval-based-Voice-Conversion-WebUI), [StyleTTS2](https://github.com/Lucasdoreac/StyleTTS2)
 
-### Agentes e orquestração (nível 59)
+### Agentes e orquestração (nível 64)
+- [escudo-mcp](https://github.com/Lucasdoreac/escudo-mcp) · [site](https://lucasdoreac.github.io/escudo-mcp/)
 - [blackboard-mcp](https://github.com/Lucasdoreac/blackboard-mcp)
 - [meta-dev-harness](https://github.com/Lucasdoreac/meta-dev-harness)
 - [gemini-web-mcp](https://github.com/Lucasdoreac/gemini-web-mcp)
@@ -154,7 +156,7 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [projeto-final](https://github.com/Lucasdoreac/projeto-final)
 - [MeusApps](https://github.com/Lucasdoreac/MeusApps)
 - [minecraft-crossplay-lan](https://github.com/Lucasdoreac/minecraft-crossplay-lan)
-- Estudando: [data_meme_bolsonaro](https://github.com/Lucasdoreac/data_meme_bolsonaro), [godot-mcp](https://github.com/Lucasdoreac/godot-mcp), [MeltyTool](https://github.com/Lucasdoreac/MeltyTool), [three.ws](https://github.com/Lucasdoreac/three.ws), [USB-LiDAR-VL53L9](https://github.com/Lucasdoreac/USB-LiDAR-VL53L9), [vtracer](https://github.com/Lucasdoreac/vtracer)
+- Estudando: [data_meme_bolsonaro](https://github.com/Lucasdoreac/data_meme_bolsonaro), [godot-mcp](https://github.com/Lucasdoreac/godot-mcp), [MeltyTool](https://github.com/Lucasdoreac/MeltyTool), [three.ws](https://github.com/Lucasdoreac/three.ws), [USB-LiDAR-VL53L9](https://github.com/Lucasdoreac/USB-LiDAR-VL53L9), [voxanet](https://github.com/Lucasdoreac/voxanet), [vtracer](https://github.com/Lucasdoreac/vtracer)
 
 ### Produto e negócio (nível 59)
 - [guia-financeiro-etico-computacao](https://github.com/Lucasdoreac/guia-financeiro-etico-computacao)
@@ -167,6 +169,14 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [code-tracking](https://github.com/Lucasdoreac/code-tracking)
 - [meu_projeto_financeiro](https://github.com/Lucasdoreac/meu_projeto_financeiro)
 - Estudando: [sure](https://github.com/Lucasdoreac/sure)
+
+### Segurança (nível 40)
+- [trilha-controle](https://github.com/Lucasdoreac/trilha-controle) · [site](https://lucasdoreac.github.io/trilha-controle/)
+- [escudo-mcp](https://github.com/Lucasdoreac/escudo-mcp) · [site](https://lucasdoreac.github.io/escudo-mcp/)
+- [meta-dev-harness](https://github.com/Lucasdoreac/meta-dev-harness)
+- [triagem-mensagens-lfa](https://github.com/Lucasdoreac/triagem-mensagens-lfa)
+- [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
+- Estudando: [Cairn-Pentest](https://github.com/Lucasdoreac/Cairn-Pentest)
 
 ### Verificação e avaliação (nível 36)
 - [filtro-spam-lfa](https://github.com/Lucasdoreac/filtro-spam-lfa)
@@ -189,12 +199,6 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [batatinha-gourmet](https://github.com/Lucasdoreac/batatinha-gourmet)
 - [bendito-atelier-marketplace](https://github.com/Lucasdoreac/bendito-atelier-marketplace)
 - Estudando: [anthropic-quickstarts](https://github.com/Lucasdoreac/anthropic-quickstarts)
-
-### Segurança (nível 24)
-- [meta-dev-harness](https://github.com/Lucasdoreac/meta-dev-harness)
-- [triagem-mensagens-lfa](https://github.com/Lucasdoreac/triagem-mensagens-lfa)
-- [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
-- Estudando: [Cairn-Pentest](https://github.com/Lucasdoreac/Cairn-Pentest)
 
 ## Candidatos a página publicada (tem front e ainda não tem site)
 
