@@ -9,7 +9,7 @@
 
 **Proletário da tecnologia.** Construo sistemas de IA que param, conferem e pedem licença antes de agir. Estudo Ciência da Computação na UDF, em Brasília, e estou disponível para vagas e projetos em segurança digital, IA e sistemas.
 
-**[Portfólio](https://lucasdoreac.github.io/) · [Currículo](https://lucasdoreac.github.io/cv/) · [Conversar comigo](https://github.com/Lucasdoreac/Lucasdoreac/issues/new)**
+**[Portfólio](https://lucasdoreac.github.io/) · [Currículo](https://lucasdoreac.github.io/cv/) · [WhatsApp](https://wa.me/5561993580909?text=Ol%C3%A1%2C%20Hako%21%20Vim%20pelo%20seu%20GitHub.) · [Conversar no GitHub](https://github.com/Lucasdoreac/Lucasdoreac/issues/new)**
 
 ## Três projetos para testar
 
