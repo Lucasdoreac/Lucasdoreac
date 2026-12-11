@@ -1,31 +1,54 @@
-# Lucas Dórea Cardoso · `eludoc`
-
+<a href="https://lucasdoreac.github.io/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Lucas Dórea Cardoso: proletário da tecnologia. Escrevo código para tornar visível o que a sociedade aprendeu a não enxergar." src="assets/header-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/crivo-escura.png">
+  <img alt="Sistemas que passam no crivo. Três projetos: escudo-mcp, crivo-ia e trilha-controle, com o selo Aprovado." src="assets/crivo-clara.png" width="100%">
 </picture>
+</a>
 
-**Proletário da tecnologia.** Escrevo código para tornar visível o que a sociedade aprendeu a não enxergar.
+# Lucas Dórea Cardoso · Hako
+
+**Proletário da tecnologia.** Construo sistemas de IA que param, conferem e pedem licença antes de agir. Estudo Ciência da Computação na UDF, em Brasília, e estou disponível para vagas e projetos em segurança digital, IA e sistemas.
+
+**[Portfólio](https://lucasdoreac.github.io/) · [Currículo](https://lucasdoreac.github.io/cv/) · [Conversar comigo](https://github.com/Lucasdoreac/Lucasdoreac/issues/new)**
+
+## Três projetos para testar
+
+**[escudo-mcp](https://github.com/Lucasdoreac/escudo-mcp) · Segurança digital**<br>
+Procura senha no código, configuração MCP perigosa e link privado em página pública. [Ver funcionando →](https://lucasdoreac.github.io/escudo-mcp/)
+
+**[crivo-ia](https://github.com/Lucasdoreac/crivo-ia) · Inteligência artificial**<br>
+Reprova resposta de IA que foge do formato combinado, expõe dado pessoal ou piora em relação à versão anterior. [Ver funcionando →](https://lucasdoreac.github.io/crivo-ia/)
+
+**[trilha-controle](https://github.com/Lucasdoreac/trilha-controle) · Sistemas**<br>
+Para antes de uma ação sem volta e registra cada passo numa trilha encadeada. [Ver funcionando →](https://lucasdoreac.github.io/trilha-controle/)
+
+Os três são escritos em Python, têm testes automáticos e licença MIT.
+
+## Por que eu faço isso
+
+Escrevo código para tornar visível o que a sociedade aprendeu a não enxergar.
 
 > Não entrei na computação por vocação nem por privilégio. Entrei porque a onda de automação estava chegando e eu preferi aprender a nadar. O que descobri no caminho é que a mesma ferramenta que me tira o emprego pode ser usada para explicar, a quem nunca teve acesso, por que ele está sendo tirado.
 
-**Portfólio:** [lucasdoreac.github.io](https://lucasdoreac.github.io) · **Formação:** Ciência da Computação (UDF), em curso
+Marx chamou isso de alienação. Du Bois chamou de dupla consciência. Fanon mostrou como o colonialismo entra na cabeça antes de entrar no território. Lélia Gonzalez mostrou que, no Brasil, racismo e sexismo não são camadas separadas: são a mesma engrenagem.
 
----
+- Automatizo o **trabalho repetitivo**, não a experiência humana.
+- Entrego algo que funciona e que você entende como manter sem mim.
+- Não trabalho em projeto cujo objetivo seja só **reduzir quadro**.
+- Não construo sistema de vigilância ou opressão.
 
-## O fio que costura tudo
+## Também faço
 
-Meus projetos partem de uma pergunta só: **o que faz uma pessoa não conseguir enxergar a estrutura que a organiza?**
+- **[Livros de autores independentes](https://lucasdoreac.github.io/editorial/):** do manuscrito ao arquivo pronto para publicar.
+- **[LUDOC Academy](https://lucasdoreac.github.io/academy/):** pesquisa sobre agentes de IA, com fonte e data.
+- **Estudos de caso, de sistemas que hoje estão parados:** [Harness](https://lucasdoreac.github.io/trabalho/harness/), que barrava código com defeito, e [SOBER](https://lucasdoreac.github.io/trabalho/sober/), um assistente que pedia antes de agir.
 
-Marx chamou isso de alienação. Du Bois chamou de dupla consciência. Fanon mostrou como o colonialismo entra na cabeça antes de entrar no território. Lélia Gonzalez mostrou que, no Brasil, racismo e sexismo não são camadas separadas — são a mesma engrenagem.
+<details>
+<summary><b>Acervo de tecnologia social</b>: raça, trabalho, gênero, política e consciência</summary>
 
-Eu construo ferramentas. Sites, questionários, análises, mapas interativos. Cada uma tenta transformar uma abstração teórica em algo que uma pessoa sem repertório acadêmico consiga usar sozinha, no celular, sem pedir licença.
+<br>
 
----
-
-## Acervo
-
-**Isto é um acervo, não um mural do que estou fazendo esta semana.** São projetos construídos entre 2025 e 2026; cada um traz a data do último trabalho. A maioria continua no ar porque continua servindo — não porque esteja em desenvolvimento ativo. As exceções são *O nome que chegou tarde*, *Ninguém nasce sem palavras* e *Mapeamento de Perspectiva*, escritos agora e em manutenção. Meu trabalho remunerado fica fora deste acervo — com uma exceção que cabe aqui pela lógica: ajudo **[autores independentes a publicar seus livros](https://lucasdoreac.github.io/editorial/)** na Amazon, porque tirar a obra de quem não tem editora da gaveta e colocá-la no mundo é a mesma briga por acesso.
+**Isto é um acervo, não um mural do que estou fazendo esta semana.** São projetos construídos entre 2025 e 2026; cada um traz a data do último trabalho. A maioria continua no ar porque continua servindo — não porque esteja em desenvolvimento ativo. As exceções são *O nome que chegou tarde*, *Ninguém nasce sem palavras* e *Mapeamento de Perspectiva*, os mais recentes, de agosto de 2026. Meu trabalho remunerado fica fora deste acervo — com uma exceção que cabe aqui pela lógica: ajudo **[autores independentes a publicar seus livros](https://lucasdoreac.github.io/editorial/)** na Amazon, porque tirar a obra de quem não tem editora da gaveta e colocá-la no mundo é a mesma briga por acesso.
 
 ### 🩸 Raça, religião e pânico moral
 
@@ -34,13 +57,13 @@ Análise da demonização de práticas espirituais de matriz africana no Brasil,
 `HTML` `Pesquisa` `No ar`
 
 **[Reddit Language Analysis](https://github.com/Lucasdoreac/reddit-language-analysis)** — [🌐 acessar](https://lucasdoreac.github.io/reddit-language-analysis/) · *fev/2025*
-Pesquisa em PLN sobre *dog whistles*: termos aparentemente inócuos que carregam significado oculto e atravessam a moderação automática porque não usam as palavras que os filtros procuram. Documenta os vetores de ofuscação — codificação, algospeak, meme multimodal e migração para plataformas sem moderação — como **método de detecção**, não como catálogo.
-`Python` `NLP` `Metodologia aberta`
+Pesquisa em PLN sobre expressões codificadas (*dog whistles*), termos aparentemente inócuos que carregam significado oculto e atravessam a moderação automática porque não usam as palavras que os filtros procuram. Documenta os vetores de ofuscação — codificação, algospeak, meme multimodal e migração para plataformas sem moderação — como **método de detecção**, não como catálogo.
+`Python` `PLN` `Metodologia aberta`
 
 ### 🔧 Classe, trabalho e acesso
 
 **[Guia Financeiro e Ético para Carreiras em Computação](https://github.com/Lucasdoreac/guia-financeiro-etico-computacao)** — [🌐 acessar](https://lucasdoreac.github.io/guia-financeiro-etico-computacao/) · *mar/2025*
-Escrito para o estudante que é o primeiro da família a chegar na universidade e não tem quem explique salário, freelance ou o custo ético do que ele vai construir. Perspectivas financeiras reais + reflexão sobre responsabilidade profissional.
+Escrito para o estudante que é o primeiro da família a chegar na universidade e não tem quem explique salário, trabalho autônomo ou o custo ético do que ele vai construir. Perspectivas financeiras reais + reflexão sobre responsabilidade profissional.
 `No ar`
 
 **[Teste Vocacional para Computação](https://github.com/Lucasdoreac/teste-vocacional-computacao)** — [🌐 acessar](https://lucasdoreac.github.io/teste-vocacional-computacao/) · *mar/2025*
@@ -98,48 +121,12 @@ Foi minha tentativa de provar que dá para rodar orquestração de agentes local
 Governança de dados e defesa contra sabotagem interna em bancos relacionais.
 `TypeScript` `PostgreSQL`
 
----
+</details>
 
-## Engenharia em andamento
+<details>
+<summary><b>Painel de progresso</b>: atualizado todo dia por um programa</summary>
 
-O que sustenta o resto hoje, em repositórios privados:
-
-- **SOBER** — assistente pessoal e plataforma de agentes de IA, self-hosted: recebe pedidos por mensagem, executa com aprovação humana nas ações de risco e deixa trilha de auditoria.
-- **Harness pessoal de desenvolvimento** — regras, guardas e gates que governam agentes que escrevem código (Claude, Codex, Antigravity, Kiro). Cada falha encontrada vira guarda permanente, com um teste que prova que ela morde.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/fluxo-dark.svg">
-  <img alt="Fluxo: um pedido chega ao coordenador; se a ação tem risco, espera aprovação humana; o agente executa; o gate faz testes e revisão por outro modelo; tudo fica na trilha de auditoria." src="assets/fluxo-light.svg">
-</picture>
-
-**LUDOC Academy** *(em breve)* — newsletter diária com a pesquisa do estado da arte em agentes de IA, com fontes datadas, e o que aprendemos construindo. A LUDOC de antes (orquestrador, acima) foi encerrada; a Academy é o que ficou dela: estudo público.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg">
-  <img alt="Gráfico animado das contribuições no GitHub" src="dist/snake-light.svg">
-</picture>
-
----
-
-## Princípios de trabalho
-
-Minhas ferramentas existem para **aumentar autonomia**, não para cortar quadro.
-
-- ✅ Automatizo o **trabalho repetitivo**, não a **experiência humana**
-- ✅ Entrego algo que funciona e que você entende como manter sem mim
-- ✅ Sou honesto sobre o que a IA faz e o que ela não faz
-- ❌ Não trabalho em projeto cujo objetivo seja **puramente reduzir quadro**
-- ❌ Não construo sistema de vigilância ou opressão — meu código é para libertar
-
----
-
-## Contato
-
-Aberto a conversa com quem é **trabalhador** e quer entender o que a IA está fazendo com o seu ofício; quem **empreende** e quer modernizar sem demitir; quem está no **serviço público** e precisa de soberania tecnológica; quem **escreveu um livro** e quer publicá-lo com acabamento profissional ([como faço isso](https://lucasdoreac.github.io/editorial/)); e quem tem **experiência** e quer me dar conselho honesto.
-
-Abra uma [issue](https://github.com/Lucasdoreac/Lucasdoreac/issues) ou me chame no LinkedIn.
-
-> Transparência é soberania. Um trabalhador que aprende a programar tem o dever de usar isso para empoderar outros trabalhadores — não para substituí-los.
+<br>
 
 <!-- jogo:inicio -->
 ## 🎮 Painel de Progresso
@@ -187,3 +174,10 @@ Abra uma [issue](https://github.com/Lucasdoreac/Lucasdoreac/issues) ou me chame 
 <sub>Gerado automaticamente em 2026-12-10 · [como funciona](radar/radar.py)</sub>
 
 <!-- jogo:fim -->
+
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg">
+  <img alt="Gráfico animado das contribuições no GitHub" src="dist/snake-light.svg">
+</picture>
