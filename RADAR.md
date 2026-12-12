@@ -62,8 +62,8 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - Estudando: [anthropic-quickstarts](https://github.com/Lucasdoreac/anthropic-quickstarts), [godot-mcp](https://github.com/Lucasdoreac/godot-mcp), [LUDOC-s-gemini-mcp-tool](https://github.com/Lucasdoreac/LUDOC-s-gemini-mcp-tool), [medo-delirio-api](https://github.com/Lucasdoreac/medo-delirio-api), [POO_python-orientacao-a-objetos](https://github.com/Lucasdoreac/POO_python-orientacao-a-objetos), [public-apis](https://github.com/Lucasdoreac/public-apis), [three.ws](https://github.com/Lucasdoreac/three.ws)
 
 ### Frontend e acessibilidade (nível 94)
-- [teste-vocacional-computacao](https://github.com/Lucasdoreac/teste-vocacional-computacao)
 - [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
+- [teste-vocacional-computacao](https://github.com/Lucasdoreac/teste-vocacional-computacao)
 - [editorial](https://github.com/Lucasdoreac/editorial)
 - [interfaces-usuario](https://github.com/Lucasdoreac/interfaces-usuario)
 - [ASSASSINASSEMOS](https://github.com/Lucasdoreac/ASSASSINASSEMOS) · [site](https://lucasdoreac.github.io/ASSASSINASSEMOS/)
@@ -171,8 +171,8 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - Estudando: [sure](https://github.com/Lucasdoreac/sure)
 
 ### Segurança (nível 40)
-- [trilha-controle](https://github.com/Lucasdoreac/trilha-controle) · [site](https://lucasdoreac.github.io/trilha-controle/)
 - [escudo-mcp](https://github.com/Lucasdoreac/escudo-mcp) · [site](https://lucasdoreac.github.io/escudo-mcp/)
+- [trilha-controle](https://github.com/Lucasdoreac/trilha-controle) · [site](https://lucasdoreac.github.io/trilha-controle/)
 - [meta-dev-harness](https://github.com/Lucasdoreac/meta-dev-harness)
 - [triagem-mensagens-lfa](https://github.com/Lucasdoreac/triagem-mensagens-lfa)
 - [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
