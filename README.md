@@ -150,7 +150,7 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
 | ⚙️ Engenharia de software | Mestre | 84.1 | 94 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
 | 🌱 Tecnologia social e pesquisa | Mestre | 42.5 | 76 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
 | 📊 Dados, PLN e IA clássica | Mestre | 35.9 | 70 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
-| 🎮 Computação gráfica e jogos | Especialista | 34.7 | 68 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
+| 🎮 Computação gráfica e jogos | Especialista | 34.7 | 69 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
 | 🤖 Agentes e orquestração | Especialista | 34.3 | 68 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
 | 💼 Produto e negócio | Especialista | 26.9 | 59 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
 | 🔒 Segurança | Especialista | 19.3 | 47 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
@@ -171,7 +171,7 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
 - ✅ **Primeiro servidor MCP público** — O blackboard-mcp está publicado e acessível no GitHub. ([prova](https://github.com/Lucasdoreac/blackboard-mcp))
 - ✅ **Primeira página publicada** — Uma página pessoal está no ar via GitHub Pages. ([prova](https://lucasdoreac.github.io))
 
-<sub>Gerado automaticamente em 2026-12-13 · [como funciona](radar/radar.py)</sub>
+<sub>Gerado automaticamente em 2026-12-15 · [como funciona](radar/radar.py)</sub>
 
 <!-- jogo:fim -->
 

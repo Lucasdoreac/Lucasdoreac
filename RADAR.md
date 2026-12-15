@@ -19,7 +19,7 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 | Segurança | 47 | 50 | 6 | 1 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
 | Produto e negócio | 59 | 62 | 9 | 1 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
 | Agentes e orquestração | 68 | 90 | 13 | 22 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
-| Computação gráfica e jogos | 68 | 79 | 12 | 7 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
+| Computação gráfica e jogos | 69 | 79 | 12 | 7 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
 | Dados, PLN e IA clássica | 70 | 82 | 12 | 10 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
 | Tecnologia social e pesquisa | 76 | 76 | 14 | 0 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
 | Engenharia de software | 94 | 96 | 31 | 7 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
@@ -28,8 +28,8 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 ## Repositórios por área
 
 ### Frontend e acessibilidade (nível 95)
-- [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
 - [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
+- [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
 - [teste-vocacional-computacao](https://github.com/Lucasdoreac/teste-vocacional-computacao)
 - [editorial](https://github.com/Lucasdoreac/editorial)
 - [interfaces-usuario](https://github.com/Lucasdoreac/interfaces-usuario)
@@ -131,6 +131,21 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [fundamentos-uml](https://github.com/Lucasdoreac/fundamentos-uml)
 - Estudando: [anthropic-cookbook](https://github.com/Lucasdoreac/anthropic-cookbook), [data_meme_bolsonaro](https://github.com/Lucasdoreac/data_meme_bolsonaro), [InteligenciaArtificial_LinguagensFormais_Automatos](https://github.com/Lucasdoreac/InteligenciaArtificial_LinguagensFormais_Automatos), [LFA-1](https://github.com/Lucasdoreac/LFA-1), [LUDOC-s-gemini-mcp-tool](https://github.com/Lucasdoreac/LUDOC-s-gemini-mcp-tool), [LUDOCs-claude-code-analysis](https://github.com/Lucasdoreac/LUDOCs-claude-code-analysis), [nlm](https://github.com/Lucasdoreac/nlm), [RAG-TCC](https://github.com/Lucasdoreac/RAG-TCC), [Retrieval-based-Voice-Conversion-WebUI](https://github.com/Lucasdoreac/Retrieval-based-Voice-Conversion-WebUI), [StyleTTS2](https://github.com/Lucasdoreac/StyleTTS2)
 
+### Computação gráfica e jogos (nível 69)
+- [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
+- [security-systems-rut](https://github.com/Lucasdoreac/security-systems-rut)
+- [itch-html5-publishing-skill](https://github.com/Lucasdoreac/itch-html5-publishing-skill)
+- [hello-triangle-web-csharp](https://github.com/Lucasdoreac/hello-triangle-web-csharp)
+- [hako-labs-addons](https://github.com/Lucasdoreac/hako-labs-addons)
+- [learn_lwjgl](https://github.com/Lucasdoreac/learn_lwjgl)
+- [taverna-da-impressao-site](https://github.com/Lucasdoreac/taverna-da-impressao-site)
+- [LearnSilk.NET](https://github.com/Lucasdoreac/LearnSilk.NET)
+- [appProvaA1Celular](https://github.com/Lucasdoreac/appProvaA1Celular)
+- [projeto-final](https://github.com/Lucasdoreac/projeto-final)
+- [MeusApps](https://github.com/Lucasdoreac/MeusApps)
+- [minecraft-crossplay-lan](https://github.com/Lucasdoreac/minecraft-crossplay-lan)
+- Estudando: [data_meme_bolsonaro](https://github.com/Lucasdoreac/data_meme_bolsonaro), [godot-mcp](https://github.com/Lucasdoreac/godot-mcp), [MeltyTool](https://github.com/Lucasdoreac/MeltyTool), [three.ws](https://github.com/Lucasdoreac/three.ws), [USB-LiDAR-VL53L9](https://github.com/Lucasdoreac/USB-LiDAR-VL53L9), [voxanet](https://github.com/Lucasdoreac/voxanet), [vtracer](https://github.com/Lucasdoreac/vtracer)
+
 ### Agentes e orquestração (nível 68)
 - [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
 - [escudo-mcp](https://github.com/Lucasdoreac/escudo-mcp) · [site](https://lucasdoreac.github.io/escudo-mcp/)
@@ -146,21 +161,6 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [php-mcp-protocol-server](https://github.com/Lucasdoreac/php-mcp-protocol-server)
 - [claude-mcp-toolkit](https://github.com/Lucasdoreac/claude-mcp-toolkit)
 - Estudando: [A2A](https://github.com/Lucasdoreac/A2A), [ai-memory](https://github.com/Lucasdoreac/ai-memory), [anthropic-cookbook](https://github.com/Lucasdoreac/anthropic-cookbook), [astryx](https://github.com/Lucasdoreac/astryx), [chrome-devtools-mcp](https://github.com/Lucasdoreac/chrome-devtools-mcp), [elephant-goldfish-model](https://github.com/Lucasdoreac/elephant-goldfish-model), [godot-mcp](https://github.com/Lucasdoreac/godot-mcp), [groq-desktop-beta](https://github.com/Lucasdoreac/groq-desktop-beta), [hermes-agent](https://github.com/Lucasdoreac/hermes-agent), [k-dense-byok](https://github.com/Lucasdoreac/k-dense-byok), [LUDOC-s-gemini-mcp-tool](https://github.com/Lucasdoreac/LUDOC-s-gemini-mcp-tool), [Ludoc-s-OmniRoute](https://github.com/Lucasdoreac/Ludoc-s-OmniRoute), [ludoc-storm](https://github.com/Lucasdoreac/ludoc-storm), [LUDOCs-autoresearch](https://github.com/Lucasdoreac/LUDOCs-autoresearch), [LUDOCs-claude-code-2.1.88](https://github.com/Lucasdoreac/LUDOCs-claude-code-2.1.88), [LUDOCs-claude-code-analysis](https://github.com/Lucasdoreac/LUDOCs-claude-code-analysis), [LUDOCs-reversa](https://github.com/Lucasdoreac/LUDOCs-reversa), [MiniCPM](https://github.com/Lucasdoreac/MiniCPM), [rea](https://github.com/Lucasdoreac/rea), [snake](https://github.com/Lucasdoreac/snake), [superpowers](https://github.com/Lucasdoreac/superpowers), [three.ws](https://github.com/Lucasdoreac/three.ws)
-
-### Computação gráfica e jogos (nível 68)
-- [security-systems-rut](https://github.com/Lucasdoreac/security-systems-rut)
-- [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
-- [itch-html5-publishing-skill](https://github.com/Lucasdoreac/itch-html5-publishing-skill)
-- [hello-triangle-web-csharp](https://github.com/Lucasdoreac/hello-triangle-web-csharp)
-- [hako-labs-addons](https://github.com/Lucasdoreac/hako-labs-addons)
-- [learn_lwjgl](https://github.com/Lucasdoreac/learn_lwjgl)
-- [taverna-da-impressao-site](https://github.com/Lucasdoreac/taverna-da-impressao-site)
-- [LearnSilk.NET](https://github.com/Lucasdoreac/LearnSilk.NET)
-- [appProvaA1Celular](https://github.com/Lucasdoreac/appProvaA1Celular)
-- [projeto-final](https://github.com/Lucasdoreac/projeto-final)
-- [MeusApps](https://github.com/Lucasdoreac/MeusApps)
-- [minecraft-crossplay-lan](https://github.com/Lucasdoreac/minecraft-crossplay-lan)
-- Estudando: [data_meme_bolsonaro](https://github.com/Lucasdoreac/data_meme_bolsonaro), [godot-mcp](https://github.com/Lucasdoreac/godot-mcp), [MeltyTool](https://github.com/Lucasdoreac/MeltyTool), [three.ws](https://github.com/Lucasdoreac/three.ws), [USB-LiDAR-VL53L9](https://github.com/Lucasdoreac/USB-LiDAR-VL53L9), [voxanet](https://github.com/Lucasdoreac/voxanet), [vtracer](https://github.com/Lucasdoreac/vtracer)
 
 ### Produto e negócio (nível 59)
 - [guia-financeiro-etico-computacao](https://github.com/Lucasdoreac/guia-financeiro-etico-computacao)
