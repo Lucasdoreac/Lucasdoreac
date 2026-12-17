@@ -140,7 +140,7 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
   <img alt="Barra de progresso do nível geral" src="dist/jogo-barra-light.svg">
 </picture>
 
-**Nível 61/100** — XP total acumulado: 401.7
+**Nível 61/100** — XP total acumulado: 399.7
 
 ### ⚔️ Quests por área
 
@@ -150,11 +150,11 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
 | ⚙️ Engenharia de software | Mestre | 84.1 | 94 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
 | 🌱 Tecnologia social e pesquisa | Mestre | 42.5 | 76 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
 | 📊 Dados, PLN e IA clássica | Mestre | 35.9 | 70 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
-| 🎮 Computação gráfica e jogos | Especialista | 34.7 | 69 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
 | 🤖 Agentes e orquestração | Especialista | 34.3 | 68 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
+| 🎮 Computação gráfica e jogos | Especialista | 33.7 | 67 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
 | 💼 Produto e negócio | Especialista | 26.9 | 59 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
 | 🔒 Segurança | Especialista | 19.3 | 47 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
-| 🧪 Verificação e avaliação | Artesão | 13.2 | 36 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
+| 🧪 Verificação e avaliação | Artesão | 12.2 | 33 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
 | 🧠 Deep learning e modelos | Artesão | 11.2 | 31 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
 | 🏗️ Infraestrutura e DevOps | Artesão | 11.1 | 31 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
 
@@ -171,7 +171,7 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
 - ✅ **Primeiro servidor MCP público** — O blackboard-mcp está publicado e acessível no GitHub. ([prova](https://github.com/Lucasdoreac/blackboard-mcp))
 - ✅ **Primeira página publicada** — Uma página pessoal está no ar via GitHub Pages. ([prova](https://lucasdoreac.github.io))
 
-<sub>Gerado automaticamente em 2026-12-16 · [como funciona](radar/radar.py)</sub>
+<sub>Gerado automaticamente em 2026-12-17 · [como funciona](radar/radar.py)</sub>
 
 <!-- jogo:fim -->
 

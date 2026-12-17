@@ -11,10 +11,10 @@
   <text x="150" y="122" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 34.3</text>
   <rect x="286" y="58" width="248" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
   <text x="410" y="76" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2328">🧪 Verificação e avaliação</text>
-  <text x="410" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Artesão · nível 36</text>
+  <text x="410" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Artesão · nível 33</text>
   <rect x="296" y="100" width="228" height="8" rx="4" fill="#d0d7de"/>
-  <rect x="296" y="100" width="82" height="8" rx="4" fill="#0969da"/>
-  <text x="410" y="122" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 13.2</text>
+  <rect x="296" y="100" width="75" height="8" rx="4" fill="#0969da"/>
+  <text x="410" y="122" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 12.2</text>
   <rect x="546" y="58" width="248" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
   <text x="670" y="76" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2328">🧠 Deep learning e modelos</text>
   <text x="670" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Artesão · nível 31</text>
@@ -47,10 +47,10 @@
   <text x="150" y="282" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 88.6</text>
   <rect x="286" y="218" width="248" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
   <text x="410" y="236" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2328">🎮 Computação gráfica e jogos</text>
-  <text x="410" y="252" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Especialista · nível 69</text>
+  <text x="410" y="252" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Especialista · nível 67</text>
   <rect x="296" y="260" width="228" height="8" rx="4" fill="#d0d7de"/>
-  <rect x="296" y="260" width="157" height="8" rx="4" fill="#0969da"/>
-  <text x="410" y="282" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 34.7</text>
+  <rect x="296" y="260" width="153" height="8" rx="4" fill="#0969da"/>
+  <text x="410" y="282" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 33.7</text>
   <rect x="546" y="218" width="248" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
   <text x="670" y="236" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2328">🔒 Segurança</text>
   <text x="670" y="252" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Especialista · nível 47</text>
