@@ -140,22 +140,22 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
   <img alt="Barra de progresso do nível geral" src="dist/jogo-barra-light.svg">
 </picture>
 
-**Nível 61/100** — XP total acumulado: 399.7
+**Nível 62/100** — XP total acumulado: 429.2
 
 ### ⚔️ Quests por área
 
 | Área | Faixa | XP | Nível | Próxima missão |
 |---|---|---:|---:|---|
-| 🎨 Frontend e acessibilidade | Mestre | 88.6 | 95 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
-| ⚙️ Engenharia de software | Mestre | 84.1 | 94 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
-| 🌱 Tecnologia social e pesquisa | Mestre | 42.5 | 76 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
-| 📊 Dados, PLN e IA clássica | Mestre | 35.9 | 70 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
-| 🤖 Agentes e orquestração | Especialista | 34.3 | 68 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
-| 🎮 Computação gráfica e jogos | Especialista | 33.7 | 67 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
-| 💼 Produto e negócio | Especialista | 26.9 | 59 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
+| 🎨 Frontend e acessibilidade | Mestre | 104.8 | 97 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
+| ⚙️ Engenharia de software | Mestre | 89.2 | 95 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
+| 🌱 Tecnologia social e pesquisa | Mestre | 44.7 | 77 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
+| 📊 Dados, PLN e IA clássica | Mestre | 37.1 | 71 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
+| 🤖 Agentes e orquestração | Mestre | 35.3 | 69 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
+| 🎮 Computação gráfica e jogos | Especialista | 34.9 | 69 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
+| 💼 Produto e negócio | Especialista | 28.1 | 61 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
 | 🔒 Segurança | Especialista | 19.3 | 47 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
+| 🧠 Deep learning e modelos | Artesão | 12.5 | 34 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
 | 🧪 Verificação e avaliação | Artesão | 12.2 | 33 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
-| 🧠 Deep learning e modelos | Artesão | 11.2 | 31 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
 | 🏗️ Infraestrutura e DevOps | Artesão | 11.1 | 31 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
 
 ### 🌳 Árvore de talentos
@@ -171,7 +171,7 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
 - ✅ **Primeiro servidor MCP público** — O blackboard-mcp está publicado e acessível no GitHub. ([prova](https://github.com/Lucasdoreac/blackboard-mcp))
 - ✅ **Primeira página publicada** — Uma página pessoal está no ar via GitHub Pages. ([prova](https://lucasdoreac.github.io))
 
-<sub>Gerado automaticamente em 2026-12-18 · [como funciona](radar/radar.py)</sub>
+<sub>Gerado automaticamente em 2026-12-19 · [como funciona](radar/radar.py)</sub>
 
 <!-- jogo:fim -->
 
