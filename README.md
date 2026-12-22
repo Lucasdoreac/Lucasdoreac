@@ -140,7 +140,7 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
   <img alt="Barra de progresso do nível geral" src="dist/jogo-barra-light.svg">
 </picture>
 
-**Nível 63/100** — XP total acumulado: 437.2
+**Nível 63/100** — XP total acumulado: 441.2
 
 ### ⚔️ Quests por área
 
@@ -149,7 +149,7 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
 | 🎨 Frontend e acessibilidade | Mestre | 98.4 | 96 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
 | ⚙️ Engenharia de software | Mestre | 96.4 | 96 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
 | 🌱 Tecnologia social e pesquisa | Mestre | 50.2 | 81 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
-| 🎮 Computação gráfica e jogos | Mestre | 38.1 | 72 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
+| 🎮 Computação gráfica e jogos | Mestre | 42.1 | 75 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
 | 🤖 Agentes e orquestração | Mestre | 35.3 | 69 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
 | 📊 Dados, PLN e IA clássica | Especialista | 34.4 | 68 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
 | 💼 Produto e negócio | Especialista | 31.1 | 65 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
@@ -171,7 +171,7 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
 - ✅ **Primeiro servidor MCP público** — O blackboard-mcp está publicado e acessível no GitHub. ([prova](https://github.com/Lucasdoreac/blackboard-mcp))
 - ✅ **Primeira página publicada** — Uma página pessoal está no ar via GitHub Pages. ([prova](https://lucasdoreac.github.io))
 
-<sub>Gerado automaticamente em 2026-12-21 · [como funciona](radar/radar.py)</sub>
+<sub>Gerado automaticamente em 2026-12-22 · [como funciona](radar/radar.py)</sub>
 
 <!-- jogo:fim -->
 
