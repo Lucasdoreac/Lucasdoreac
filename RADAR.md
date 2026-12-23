@@ -20,7 +20,7 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 | Produto e negócio | 65 | 65 | 10 | 0 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
 | Dados, PLN e IA clássica | 68 | 72 | 11 | 2 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
 | Agentes e orquestração | 69 | 71 | 13 | 1 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
-| Computação gráfica e jogos | 75 | 77 | 15 | 1 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
+| Computação gráfica e jogos | 74 | 75 | 15 | 1 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
 | Tecnologia social e pesquisa | 81 | 81 | 16 | 0 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
 | Engenharia de software | 96 | 96 | 33 | 0 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
 | Frontend e acessibilidade | 96 | 96 | 34 | 1 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
@@ -117,9 +117,9 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [batatinha-gourmet](https://github.com/Lucasdoreac/batatinha-gourmet)
 - [claude-mcp-toolkit](https://github.com/Lucasdoreac/claude-mcp-toolkit)
 
-### Computação gráfica e jogos (nível 75)
-- [cao-pixelador](https://github.com/Lucasdoreac/cao-pixelador) · [site](https://lucasdoreac.github.io/cao-pixelador/)
+### Computação gráfica e jogos (nível 74)
 - [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
+- [cao-pixelador](https://github.com/Lucasdoreac/cao-pixelador) · [site](https://lucasdoreac.github.io/cao-pixelador/)
 - [hako-team](https://github.com/Lucasdoreac/hako-team) · [site](https://lucasdoreac.github.io/hako-team/)
 - [taverna-da-impressao-site](https://github.com/Lucasdoreac/taverna-da-impressao-site)
 - [itch-html5-publishing-skill](https://github.com/Lucasdoreac/itch-html5-publishing-skill)
