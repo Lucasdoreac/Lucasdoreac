@@ -1,9 +1,14 @@
-# Lucas Dórea Cardoso · `eludoc`
+# Hako · Segurança digital, IA e tecnologia
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Lucas Dórea Cardoso: proletário da tecnologia. Escrevo código para tornar visível o que a sociedade aprendeu a não enxergar." src="assets/header-light.svg">
-</picture>
+**Lucas Dórea Cardoso · Proletário da tecnologia.**
+
+[![Consulta fictícia de prazo no Blackboard, com o resultado exibido ao lado da pergunta](assets/demonstracao-blackboard.png)](https://lucasdoreac.github.io/trabalho/blackboard/)
+
+## Explorar os trabalhos
+
+- [Um prazo à vista](https://lucasdoreac.github.io/trabalho/blackboard/) acompanha uma atividade do Blackboard até a data que o assistente consegue consultar.
+- [O sentido ao redor](https://lucasdoreac.github.io/trabalho/linguagem/) mostra como as palavras vizinhas mudam a leitura de uma expressão.
+- [Portfólio e contato](https://lucasdoreac.github.io/#contato) para conversar sobre uma adaptação.
 
 **Proletário da tecnologia.** Escrevo código para tornar visível o que a sociedade aprendeu a não enxergar.
 
