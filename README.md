@@ -140,14 +140,14 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
   <img alt="Barra de progresso do nível geral" src="dist/jogo-barra-light.svg">
 </picture>
 
-**Nível 63/100** — XP total acumulado: 437.2
+**Nível 63/100** — XP total acumulado: 440.9
 
 ### ⚔️ Quests por área
 
 | Área | Faixa | XP | Nível | Próxima missão |
 |---|---|---:|---:|---|
+| 🎨 Frontend e acessibilidade | Mestre | 100.1 | 96 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
 | ⚙️ Engenharia de software | Mestre | 96.4 | 96 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
-| 🎨 Frontend e acessibilidade | Mestre | 96.4 | 96 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
 | 🌱 Tecnologia social e pesquisa | Mestre | 50.2 | 81 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
 | 🎮 Computação gráfica e jogos | Mestre | 40.1 | 74 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
 | 🤖 Agentes e orquestração | Mestre | 35.3 | 69 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
@@ -171,7 +171,7 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
 - ✅ **Primeiro servidor MCP público** — O blackboard-mcp está publicado e acessível no GitHub. ([prova](https://github.com/Lucasdoreac/blackboard-mcp))
 - ✅ **Primeira página publicada** — Uma página pessoal está no ar via GitHub Pages. ([prova](https://lucasdoreac.github.io))
 
-<sub>Gerado automaticamente em 2026-12-24 · [como funciona](radar/radar.py)</sub>
+<sub>Gerado automaticamente em 2026-12-25 · [como funciona](radar/radar.py)</sub>
 
 <!-- jogo:fim -->
 

@@ -15,15 +15,15 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 |---|---:|---:|---:|---:|---|
 | Verificação e avaliação | 33 | 33 | 4 | 0 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
 | Deep learning e modelos | 34 | 41 | 5 | 2 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
-| Infraestrutura e DevOps | 36 | 36 | 4 | 0 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
-| Segurança | 40 | 40 | 5 | 0 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
+| Infraestrutura e DevOps | 36 | 40 | 4 | 1 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
+| Segurança | 40 | 44 | 5 | 1 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
 | Produto e negócio | 65 | 65 | 10 | 0 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
 | Dados, PLN e IA clássica | 68 | 72 | 11 | 2 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
-| Agentes e orquestração | 69 | 71 | 13 | 1 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
+| Agentes e orquestração | 69 | 73 | 13 | 2 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
 | Computação gráfica e jogos | 74 | 75 | 15 | 1 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
 | Tecnologia social e pesquisa | 81 | 81 | 16 | 0 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
 | Engenharia de software | 96 | 96 | 33 | 0 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
-| Frontend e acessibilidade | 96 | 96 | 34 | 1 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
+| Frontend e acessibilidade | 96 | 97 | 35 | 1 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
 
 ## Repositórios por área
 
@@ -63,14 +63,15 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [tcc-limark](https://github.com/Lucasdoreac/tcc-limark)
 
 ### Frontend e acessibilidade (nível 96)
+- [imagens-melhores-de-ia](https://github.com/Lucasdoreac/imagens-melhores-de-ia) · [site](https://lucasdoreac.github.io/imagens-melhores-de-ia/)
+- [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
+- [dupe-cifras](https://github.com/Lucasdoreac/dupe-cifras)
 - [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
 - [2uni-doces-magicos](https://github.com/Lucasdoreac/2uni-doces-magicos) · [site](https://lucasdoreac.github.io/2uni-doces-magicos)
 - [ASSASSINASSEMOS](https://github.com/Lucasdoreac/ASSASSINASSEMOS) · [site](https://lucasdoreac.github.io/ASSASSINASSEMOS/)
-- [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
 - [taverna-da-impressao-site](https://github.com/Lucasdoreac/taverna-da-impressao-site)
 - [uml](https://github.com/Lucasdoreac/uml) · [site](https://lucasdoreac.github.io/uml/)
 - [learning-platform](https://github.com/Lucasdoreac/learning-platform)
-- [imagens-melhores-de-ia](https://github.com/Lucasdoreac/imagens-melhores-de-ia) · [site](https://lucasdoreac.github.io/imagens-melhores-de-ia/)
 - [udf-computacao-noturno](https://github.com/Lucasdoreac/udf-computacao-noturno)
 - [programacao-orientada-objetos](https://github.com/Lucasdoreac/programacao-orientada-objetos)
 - [fundamentos-uml](https://github.com/Lucasdoreac/fundamentos-uml)
@@ -149,7 +150,7 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [claudecodeludoc](https://github.com/Lucasdoreac/claudecodeludoc)
 - [php-mcp-protocol-server](https://github.com/Lucasdoreac/php-mcp-protocol-server)
 - [claude-mcp-toolkit](https://github.com/Lucasdoreac/claude-mcp-toolkit)
-- Estudando: [freefall](https://github.com/Lucasdoreac/freefall)
+- Estudando: [ECC](https://github.com/Lucasdoreac/ECC), [freefall](https://github.com/Lucasdoreac/freefall)
 
 ### Dados, PLN e IA clássica (nível 68)
 - [fundamentos-uml](https://github.com/Lucasdoreac/fundamentos-uml)
@@ -183,12 +184,14 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [meta-dev-harness](https://github.com/Lucasdoreac/meta-dev-harness)
 - [triagem-mensagens-lfa](https://github.com/Lucasdoreac/triagem-mensagens-lfa)
 - [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
+- Estudando: [ECC](https://github.com/Lucasdoreac/ECC)
 
 ### Infraestrutura e DevOps (nível 36)
 - [meta-dev-harness](https://github.com/Lucasdoreac/meta-dev-harness)
 - [shared-resources](https://github.com/Lucasdoreac/shared-resources)
 - [dev-local](https://github.com/Lucasdoreac/dev-local)
 - [bendito-atelier-marketplace](https://github.com/Lucasdoreac/bendito-atelier-marketplace)
+- Estudando: [ECC](https://github.com/Lucasdoreac/ECC)
 
 ### Deep learning e modelos (nível 34)
 - [fundamentos-uml](https://github.com/Lucasdoreac/fundamentos-uml)
@@ -211,6 +214,7 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [bendito-atelier-marketplace](https://github.com/Lucasdoreac/bendito-atelier-marketplace)
 - [campus](https://github.com/Lucasdoreac/campus)
 - [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
+- [dupe-cifras](https://github.com/Lucasdoreac/dupe-cifras)
 - [editorial](https://github.com/Lucasdoreac/editorial)
 - [estagio-publico](https://github.com/Lucasdoreac/estagio-publico)
 - [expo-app](https://github.com/Lucasdoreac/expo-app)
