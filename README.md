@@ -140,19 +140,19 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
   <img alt="Barra de progresso do nível geral" src="dist/jogo-barra-light.svg">
 </picture>
 
-**Nível 63/100** — XP total acumulado: 440.9
+**Nível 63/100** — XP total acumulado: 442.0
 
 ### ⚔️ Quests por área
 
 | Área | Faixa | XP | Nível | Próxima missão |
 |---|---|---:|---:|---|
-| 🎨 Frontend e acessibilidade | Mestre | 100.1 | 96 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
+| 🎨 Frontend e acessibilidade | Mestre | 100.6 | 97 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
 | ⚙️ Engenharia de software | Mestre | 96.4 | 96 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
 | 🌱 Tecnologia social e pesquisa | Mestre | 50.2 | 81 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
-| 🎮 Computação gráfica e jogos | Mestre | 40.1 | 74 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
+| 🎮 Computação gráfica e jogos | Mestre | 40.3 | 74 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
 | 🤖 Agentes e orquestração | Mestre | 35.3 | 69 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
 | 📊 Dados, PLN e IA clássica | Especialista | 34.4 | 68 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
-| 💼 Produto e negócio | Especialista | 31.1 | 65 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
+| 💼 Produto e negócio | Especialista | 31.3 | 65 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
 | 🔒 Segurança | Artesão | 15.3 | 40 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
 | 🏗️ Infraestrutura e DevOps | Artesão | 13.5 | 36 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
 | 🧠 Deep learning e modelos | Artesão | 12.5 | 34 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
@@ -171,7 +171,7 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
 - ✅ **Primeiro servidor MCP público** — O blackboard-mcp está publicado e acessível no GitHub. ([prova](https://github.com/Lucasdoreac/blackboard-mcp))
 - ✅ **Primeira página publicada** — Uma página pessoal está no ar via GitHub Pages. ([prova](https://lucasdoreac.github.io))
 
-<sub>Gerado automaticamente em 2026-12-25 · [como funciona](radar/radar.py)</sub>
+<sub>Gerado automaticamente em 2026-12-26 · [como funciona](radar/radar.py)</sub>
 
 <!-- jogo:fim -->
 
