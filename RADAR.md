@@ -18,7 +18,7 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 | Infraestrutura e DevOps | 36 | 40 | 4 | 1 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
 | Segurança | 40 | 44 | 5 | 1 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
 | Produto e negócio | 65 | 65 | 10 | 0 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
-| Dados, PLN e IA clássica | 68 | 72 | 11 | 2 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
+| Dados, PLN e IA clássica | 67 | 71 | 11 | 2 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
 | Agentes e orquestração | 69 | 73 | 13 | 2 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
 | Computação gráfica e jogos | 74 | 76 | 15 | 1 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
 | Tecnologia social e pesquisa | 81 | 81 | 16 | 0 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
@@ -28,12 +28,12 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 ## Repositórios por área
 
 ### Frontend e acessibilidade (nível 97)
+- [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
 - [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
 - [mutley-motos-site](https://github.com/Lucasdoreac/mutley-motos-site) · [site](https://mutley-motos-site.pages.dev)
 - [dupe-cifras](https://github.com/Lucasdoreac/dupe-cifras)
 - [imagens-melhores-de-ia](https://github.com/Lucasdoreac/imagens-melhores-de-ia) · [site](https://lucasdoreac.github.io/imagens-melhores-de-ia/)
 - [taverna-da-impressao-site](https://github.com/Lucasdoreac/taverna-da-impressao-site)
-- [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
 - [2uni-doces-magicos](https://github.com/Lucasdoreac/2uni-doces-magicos) · [site](https://lucasdoreac.github.io/2uni-doces-magicos)
 - [ASSASSINASSEMOS](https://github.com/Lucasdoreac/ASSASSINASSEMOS) · [site](https://lucasdoreac.github.io/ASSASSINASSEMOS/)
 - [uml](https://github.com/Lucasdoreac/uml) · [site](https://lucasdoreac.github.io/uml/)
@@ -119,9 +119,9 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [claude-mcp-toolkit](https://github.com/Lucasdoreac/claude-mcp-toolkit)
 
 ### Computação gráfica e jogos (nível 74)
+- [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
 - [hako-team](https://github.com/Lucasdoreac/hako-team) · [site](https://lucasdoreac.github.io/hako-team/)
 - [taverna-da-impressao-site](https://github.com/Lucasdoreac/taverna-da-impressao-site)
-- [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
 - [cao-pixelador](https://github.com/Lucasdoreac/cao-pixelador) · [site](https://lucasdoreac.github.io/cao-pixelador/)
 - [itch-html5-publishing-skill](https://github.com/Lucasdoreac/itch-html5-publishing-skill)
 - [hello-triangle-web-csharp](https://github.com/Lucasdoreac/hello-triangle-web-csharp)
@@ -152,7 +152,7 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [claude-mcp-toolkit](https://github.com/Lucasdoreac/claude-mcp-toolkit)
 - Estudando: [ECC](https://github.com/Lucasdoreac/ECC), [freefall](https://github.com/Lucasdoreac/freefall)
 
-### Dados, PLN e IA clássica (nível 68)
+### Dados, PLN e IA clássica (nível 67)
 - [fundamentos-uml](https://github.com/Lucasdoreac/fundamentos-uml)
 - [reddit-language-analysis](https://github.com/Lucasdoreac/reddit-language-analysis)
 - [magia-negra-analysis](https://github.com/Lucasdoreac/magia-negra-analysis)
