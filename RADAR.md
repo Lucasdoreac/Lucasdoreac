@@ -28,12 +28,12 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 ## Repositórios por área
 
 ### Frontend e acessibilidade (nível 97)
-- [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
 - [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
-- [mutley-motos-site](https://github.com/Lucasdoreac/mutley-motos-site) · [site](https://mutley-motos-site.pages.dev)
-- [dupe-cifras](https://github.com/Lucasdoreac/dupe-cifras)
 - [imagens-melhores-de-ia](https://github.com/Lucasdoreac/imagens-melhores-de-ia) · [site](https://lucasdoreac.github.io/imagens-melhores-de-ia/)
+- [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
 - [taverna-da-impressao-site](https://github.com/Lucasdoreac/taverna-da-impressao-site)
+- [dupe-cifras](https://github.com/Lucasdoreac/dupe-cifras)
+- [mutley-motos-site](https://github.com/Lucasdoreac/mutley-motos-site) · [site](https://mutley-motos-site.pages.dev)
 - [2uni-doces-magicos](https://github.com/Lucasdoreac/2uni-doces-magicos) · [site](https://lucasdoreac.github.io/2uni-doces-magicos)
 - [ASSASSINASSEMOS](https://github.com/Lucasdoreac/ASSASSINASSEMOS) · [site](https://lucasdoreac.github.io/ASSASSINASSEMOS/)
 - [uml](https://github.com/Lucasdoreac/uml) · [site](https://lucasdoreac.github.io/uml/)
@@ -66,10 +66,10 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - Estudando: [Retrieval-based-Voice-Conversion-WebUI](https://github.com/Lucasdoreac/Retrieval-based-Voice-Conversion-WebUI)
 
 ### Engenharia de software (nível 96)
+- [crivo-ia](https://github.com/Lucasdoreac/crivo-ia) · [site](https://lucasdoreac.github.io/crivo-ia/)
 - [blackboard-mcp](https://github.com/Lucasdoreac/blackboard-mcp)
 - [udf-computacao-noturno-diario](https://github.com/Lucasdoreac/udf-computacao-noturno-diario)
 - [estagio-publico](https://github.com/Lucasdoreac/estagio-publico)
-- [crivo-ia](https://github.com/Lucasdoreac/crivo-ia) · [site](https://lucasdoreac.github.io/crivo-ia/)
 - [programacao-orientada-objetos](https://github.com/Lucasdoreac/programacao-orientada-objetos)
 - [documentacao-4.0-campus-party-2025](https://github.com/Lucasdoreac/documentacao-4.0-campus-party-2025) · [site](https://lucasdoreac.github.io/documentacao-4.0-campus-party-2025/)
 - [squad6-labtech-documentacao](https://github.com/Lucasdoreac/squad6-labtech-documentacao)
@@ -120,8 +120,8 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 
 ### Computação gráfica e jogos (nível 74)
 - [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
-- [hako-team](https://github.com/Lucasdoreac/hako-team) · [site](https://lucasdoreac.github.io/hako-team/)
 - [taverna-da-impressao-site](https://github.com/Lucasdoreac/taverna-da-impressao-site)
+- [hako-team](https://github.com/Lucasdoreac/hako-team) · [site](https://lucasdoreac.github.io/hako-team/)
 - [cao-pixelador](https://github.com/Lucasdoreac/cao-pixelador) · [site](https://lucasdoreac.github.io/cao-pixelador/)
 - [itch-html5-publishing-skill](https://github.com/Lucasdoreac/itch-html5-publishing-skill)
 - [hello-triangle-web-csharp](https://github.com/Lucasdoreac/hello-triangle-web-csharp)
