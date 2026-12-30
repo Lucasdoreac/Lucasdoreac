@@ -153,7 +153,7 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
 | 🤖 Agentes e orquestração | Mestre | 35.3 | 69 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
 | 📊 Dados, PLN e IA clássica | Especialista | 33.4 | 67 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
 | 💼 Produto e negócio | Especialista | 31.6 | 65 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
-| 🔒 Segurança | Artesão | 15.3 | 40 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
+| 🔒 Segurança | Artesão | 15.4 | 40 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
 | 🏗️ Infraestrutura e DevOps | Artesão | 13.5 | 36 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
 | 🧠 Deep learning e modelos | Artesão | 12.5 | 34 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
 | 🧪 Verificação e avaliação | Artesão | 12.2 | 33 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
@@ -171,7 +171,7 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
 - ✅ **Primeiro servidor MCP público** — O blackboard-mcp está publicado e acessível no GitHub. ([prova](https://github.com/Lucasdoreac/blackboard-mcp))
 - ✅ **Primeira página publicada** — Uma página pessoal está no ar via GitHub Pages. ([prova](https://lucasdoreac.github.io))
 
-<sub>Gerado automaticamente em 2026-12-29 · [como funciona](radar/radar.py)</sub>
+<sub>Gerado automaticamente em 2026-12-30 · [como funciona](radar/radar.py)</sub>
 
 <!-- jogo:fim -->
 
