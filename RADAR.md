@@ -16,12 +16,12 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 | Verificação e avaliação | 33 | 33 | 4 | 0 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
 | Deep learning e modelos | 34 | 41 | 5 | 2 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
 | Infraestrutura e DevOps | 36 | 40 | 4 | 1 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
-| Segurança | 40 | 44 | 5 | 1 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
+| Segurança | 42 | 46 | 5 | 1 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
 | Produto e negócio | 65 | 65 | 10 | 0 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
 | Dados, PLN e IA clássica | 67 | 71 | 11 | 2 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
 | Agentes e orquestração | 69 | 73 | 13 | 2 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
-| Computação gráfica e jogos | 74 | 76 | 15 | 1 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
-| Tecnologia social e pesquisa | 81 | 81 | 16 | 0 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
+| Computação gráfica e jogos | 76 | 78 | 15 | 1 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
+| Tecnologia social e pesquisa | 82 | 82 | 16 | 0 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
 | Engenharia de software | 96 | 96 | 33 | 0 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
 | Frontend e acessibilidade | 97 | 97 | 35 | 1 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
 
@@ -29,10 +29,11 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 
 ### Frontend e acessibilidade (nível 97)
 - [lucasdoreac.github.io](https://github.com/Lucasdoreac/lucasdoreac.github.io)
+- [hello-triangle-web-csharp](https://github.com/Lucasdoreac/hello-triangle-web-csharp)
+- [dupe-cifras](https://github.com/Lucasdoreac/dupe-cifras)
 - [imagens-melhores-de-ia](https://github.com/Lucasdoreac/imagens-melhores-de-ia) · [site](https://lucasdoreac.github.io/imagens-melhores-de-ia/)
 - [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
 - [taverna-da-impressao-site](https://github.com/Lucasdoreac/taverna-da-impressao-site)
-- [dupe-cifras](https://github.com/Lucasdoreac/dupe-cifras)
 - [mutley-motos-site](https://github.com/Lucasdoreac/mutley-motos-site) · [site](https://mutley-motos-site.pages.dev)
 - [2uni-doces-magicos](https://github.com/Lucasdoreac/2uni-doces-magicos) · [site](https://lucasdoreac.github.io/2uni-doces-magicos)
 - [ASSASSINASSEMOS](https://github.com/Lucasdoreac/ASSASSINASSEMOS) · [site](https://lucasdoreac.github.io/ASSASSINASSEMOS/)
@@ -47,7 +48,6 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [interfaces-usuario](https://github.com/Lucasdoreac/interfaces-usuario)
 - [gemini-web-mcp](https://github.com/Lucasdoreac/gemini-web-mcp)
 - [itch-html5-publishing-skill](https://github.com/Lucasdoreac/itch-html5-publishing-skill)
-- [hello-triangle-web-csharp](https://github.com/Lucasdoreac/hello-triangle-web-csharp)
 - [guerra-cultural](https://github.com/Lucasdoreac/guerra-cultural)
 - [expo-app](https://github.com/Lucasdoreac/expo-app)
 - [poo-conceitos-fundamentais](https://github.com/Lucasdoreac/poo-conceitos-fundamentais)
@@ -66,6 +66,7 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - Estudando: [Retrieval-based-Voice-Conversion-WebUI](https://github.com/Lucasdoreac/Retrieval-based-Voice-Conversion-WebUI)
 
 ### Engenharia de software (nível 96)
+- [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
 - [udf-computacao-noturno-diario](https://github.com/Lucasdoreac/udf-computacao-noturno-diario)
 - [documentacao-4.0-campus-party-2025](https://github.com/Lucasdoreac/documentacao-4.0-campus-party-2025) · [site](https://lucasdoreac.github.io/documentacao-4.0-campus-party-2025/)
 - [crivo-ia](https://github.com/Lucasdoreac/crivo-ia) · [site](https://lucasdoreac.github.io/crivo-ia/)
@@ -88,7 +89,6 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [squad3-reserva-salas](https://github.com/Lucasdoreac/squad3-reserva-salas)
 - [poo-conceitos-fundamentais](https://github.com/Lucasdoreac/poo-conceitos-fundamentais)
 - [portfolio-lucas-cardoso](https://github.com/Lucasdoreac/portfolio-lucas-cardoso)
-- [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
 - [moss-tts-kokoro-ptbr-dora](https://github.com/Lucasdoreac/moss-tts-kokoro-ptbr-dora)
 - [minecraft-crossplay-lan](https://github.com/Lucasdoreac/minecraft-crossplay-lan)
 - [mutuapix-n8n](https://github.com/Lucasdoreac/mutuapix-n8n)
@@ -100,7 +100,8 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [sonhos-magicos-poo](https://github.com/Lucasdoreac/sonhos-magicos-poo)
 - [tcc-limark](https://github.com/Lucasdoreac/tcc-limark)
 
-### Tecnologia social e pesquisa (nível 81)
+### Tecnologia social e pesquisa (nível 82)
+- [o-terminal](https://github.com/Lucasdoreac/o-terminal)
 - [reddit-language-analysis](https://github.com/Lucasdoreac/reddit-language-analysis)
 - [alternativas-software-ptbr](https://github.com/Lucasdoreac/alternativas-software-ptbr)
 - [estagio-publico](https://github.com/Lucasdoreac/estagio-publico)
@@ -113,21 +114,20 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [Alfabetiza-o-Emocional-em-Lares-Tradicionais](https://github.com/Lucasdoreac/Alfabetiza-o-Emocional-em-Lares-Tradicionais)
 - [interfaces-usuario](https://github.com/Lucasdoreac/interfaces-usuario)
 - [EcoGov](https://github.com/Lucasdoreac/EcoGov)
-- [o-terminal](https://github.com/Lucasdoreac/o-terminal)
 - [questionario-autoavaliacao](https://github.com/Lucasdoreac/questionario-autoavaliacao)
 - [batatinha-gourmet](https://github.com/Lucasdoreac/batatinha-gourmet)
 - [claude-mcp-toolkit](https://github.com/Lucasdoreac/claude-mcp-toolkit)
 
-### Computação gráfica e jogos (nível 74)
+### Computação gráfica e jogos (nível 76)
+- [hello-triangle-web-csharp](https://github.com/Lucasdoreac/hello-triangle-web-csharp)
+- [o-terminal](https://github.com/Lucasdoreac/o-terminal)
 - [cao](https://github.com/Lucasdoreac/cao) · [site](https://lucasdoreac.github.io/cao/)
 - [taverna-da-impressao-site](https://github.com/Lucasdoreac/taverna-da-impressao-site)
 - [hako-team](https://github.com/Lucasdoreac/hako-team) · [site](https://lucasdoreac.github.io/hako-team/)
 - [cao-pixelador](https://github.com/Lucasdoreac/cao-pixelador) · [site](https://lucasdoreac.github.io/cao-pixelador/)
 - [itch-html5-publishing-skill](https://github.com/Lucasdoreac/itch-html5-publishing-skill)
-- [hello-triangle-web-csharp](https://github.com/Lucasdoreac/hello-triangle-web-csharp)
 - [hako-labs-addons](https://github.com/Lucasdoreac/hako-labs-addons)
 - [learn_lwjgl](https://github.com/Lucasdoreac/learn_lwjgl)
-- [o-terminal](https://github.com/Lucasdoreac/o-terminal)
 - [LearnSilk.NET](https://github.com/Lucasdoreac/LearnSilk.NET)
 - [appProvaA1Celular](https://github.com/Lucasdoreac/appProvaA1Celular)
 - [projeto-final](https://github.com/Lucasdoreac/projeto-final)
@@ -178,12 +178,12 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [code-tracking](https://github.com/Lucasdoreac/code-tracking)
 - [meu_projeto_financeiro](https://github.com/Lucasdoreac/meu_projeto_financeiro)
 
-### Segurança (nível 40)
+### Segurança (nível 42)
+- [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
 - [trilha-controle](https://github.com/Lucasdoreac/trilha-controle) · [site](https://lucasdoreac.github.io/trilha-controle/)
 - [escudo-mcp](https://github.com/Lucasdoreac/escudo-mcp) · [site](https://lucasdoreac.github.io/escudo-mcp/)
 - [meta-dev-harness](https://github.com/Lucasdoreac/meta-dev-harness)
 - [triagem-mensagens-lfa](https://github.com/Lucasdoreac/triagem-mensagens-lfa)
-- [Core-Forense-Secure-Ledger-](https://github.com/Lucasdoreac/Core-Forense-Secure-Ledger-)
 - Estudando: [ECC](https://github.com/Lucasdoreac/ECC)
 
 ### Infraestrutura e DevOps (nível 36)
@@ -226,7 +226,6 @@ agentes, verificação e infraestrutura aparecem abaixo do que de fato pratico.
 - [guia-definitivo-redes](https://github.com/Lucasdoreac/guia-definitivo-redes)
 - [guia-financeiro-etico-computacao](https://github.com/Lucasdoreac/guia-financeiro-etico-computacao)
 - [hako-labs-addons](https://github.com/Lucasdoreac/hako-labs-addons)
-- [hello-triangle-web-csharp](https://github.com/Lucasdoreac/hello-triangle-web-csharp)
 - [horus-tabacaria](https://github.com/Lucasdoreac/horus-tabacaria)
 - [interfaces-usuario](https://github.com/Lucasdoreac/interfaces-usuario)
 - [learning-platform](https://github.com/Lucasdoreac/learning-platform)

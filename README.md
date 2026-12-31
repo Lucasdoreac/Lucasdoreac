@@ -140,20 +140,20 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
   <img alt="Barra de progresso do nível geral" src="dist/jogo-barra-light.svg">
 </picture>
 
-**Nível 63/100** — XP total acumulado: 440.1
+**Nível 63/100** — XP total acumulado: 446.6
 
 ### ⚔️ Quests por área
 
 | Área | Faixa | XP | Nível | Próxima missão |
 |---|---|---:|---:|---|
-| 🎨 Frontend e acessibilidade | Mestre | 101.1 | 97 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
-| ⚙️ Engenharia de software | Mestre | 94.5 | 96 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
-| 🌱 Tecnologia social e pesquisa | Mestre | 50.2 | 81 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
-| 🎮 Computação gráfica e jogos | Mestre | 40.6 | 74 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
+| 🎨 Frontend e acessibilidade | Mestre | 102.2 | 97 | Reconstrua uma página do acervo com auditoria de acessibilidade (leitor de tela, teclado, contraste) e publique o antes e depois. |
+| ⚙️ Engenharia de software | Mestre | 95.5 | 96 | Escreva um estudo de caso de um sistema em equipe (Reservas, Squad 3): decisões, testes e o que mudaria. |
+| 🌱 Tecnologia social e pesquisa | Mestre | 51.2 | 82 | Meça o uso de um projeto social (acessos, respostas) e escreva o que ele mudou para quem usou. |
+| 🎮 Computação gráfica e jogos | Mestre | 42.8 | 76 | Publique uma demo WebGL interativa no itch.io ou no Pages com o código explicado. |
 | 🤖 Agentes e orquestração | Mestre | 35.3 | 69 | Publique um servidor MCP pequeno com testes e documentação (o blackboard-mcp é o modelo). |
 | 📊 Dados, PLN e IA clássica | Especialista | 33.4 | 67 | Faça uma análise pública com dados abertos, pipeline reproduzível e conclusão medida. |
 | 💼 Produto e negócio | Especialista | 31.6 | 65 | Feche um projeto pago pequeno de ponta a ponta e publique o estudo de caso com o resultado do cliente. |
-| 🔒 Segurança | Artesão | 15.4 | 40 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
+| 🔒 Segurança | Artesão | 16.4 | 42 | Faça um modelo de ameaça público de um projeto seu e uma guarda testada para cada ameaça. |
 | 🏗️ Infraestrutura e DevOps | Artesão | 13.5 | 36 | Automatize o deploy de um projeto com rollback ensaiado e registre o tempo de recuperação. |
 | 🧠 Deep learning e modelos | Artesão | 12.5 | 34 | Treine e sirva um modelo pequeno (classificador em PyTorch) e meça latência e memória num Mac de 8 GB. |
 | 🧪 Verificação e avaliação | Artesão | 12.2 | 33 | Monte um conjunto de evals de agente com 10 casos dourados e rode a cada mudança (Anthropic, 'Demystifying evals'). |
@@ -171,7 +171,7 @@ Governança de dados e defesa contra sabotagem interna em bancos relacionais.
 - ✅ **Primeiro servidor MCP público** — O blackboard-mcp está publicado e acessível no GitHub. ([prova](https://github.com/Lucasdoreac/blackboard-mcp))
 - ✅ **Primeira página publicada** — Uma página pessoal está no ar via GitHub Pages. ([prova](https://lucasdoreac.github.io))
 
-<sub>Gerado automaticamente em 2026-12-30 · [como funciona](radar/radar.py)</sub>
+<sub>Gerado automaticamente em 2026-12-31 · [como funciona](radar/radar.py)</sub>
 
 <!-- jogo:fim -->
 

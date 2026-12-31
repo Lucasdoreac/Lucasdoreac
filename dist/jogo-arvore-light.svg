@@ -32,7 +32,7 @@
   <text x="410" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Mestre · nível 96</text>
   <rect x="296" y="180" width="228" height="8" rx="4" fill="#d0d7de"/>
   <rect x="296" y="180" width="219" height="8" rx="4" fill="#0969da"/>
-  <text x="410" y="202" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 94.5</text>
+  <text x="410" y="202" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 95.5</text>
   <rect x="546" y="138" width="248" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
   <text x="670" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2328">🏗️ Infraestrutura e DevOps</text>
   <text x="670" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Artesão · nível 36</text>
@@ -44,19 +44,19 @@
   <text x="150" y="252" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Mestre · nível 97</text>
   <rect x="36" y="260" width="228" height="8" rx="4" fill="#d0d7de"/>
   <rect x="36" y="260" width="221" height="8" rx="4" fill="#0969da"/>
-  <text x="150" y="282" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 101.1</text>
+  <text x="150" y="282" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 102.2</text>
   <rect x="286" y="218" width="248" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
   <text x="410" y="236" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2328">🎮 Computação gráfica e jogos</text>
-  <text x="410" y="252" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Mestre · nível 74</text>
+  <text x="410" y="252" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Mestre · nível 76</text>
   <rect x="296" y="260" width="228" height="8" rx="4" fill="#d0d7de"/>
-  <rect x="296" y="260" width="169" height="8" rx="4" fill="#0969da"/>
-  <text x="410" y="282" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 40.6</text>
+  <rect x="296" y="260" width="173" height="8" rx="4" fill="#0969da"/>
+  <text x="410" y="282" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 42.8</text>
   <rect x="546" y="218" width="248" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
   <text x="670" y="236" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2328">🔒 Segurança</text>
-  <text x="670" y="252" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Artesão · nível 40</text>
+  <text x="670" y="252" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Artesão · nível 42</text>
   <rect x="556" y="260" width="228" height="8" rx="4" fill="#d0d7de"/>
-  <rect x="556" y="260" width="91" height="8" rx="4" fill="#0969da"/>
-  <text x="670" y="282" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 15.4</text>
+  <rect x="556" y="260" width="96" height="8" rx="4" fill="#0969da"/>
+  <text x="670" y="282" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 16.4</text>
   <rect x="26" y="298" width="248" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
   <text x="150" y="316" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2328">💼 Produto e negócio</text>
   <text x="150" y="332" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Especialista · nível 65</text>
@@ -65,8 +65,8 @@
   <text x="150" y="362" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 31.6</text>
   <rect x="286" y="298" width="248" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
   <text x="410" y="316" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2328">🌱 Tecnologia social e pesquisa</text>
-  <text x="410" y="332" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Mestre · nível 81</text>
+  <text x="410" y="332" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">Mestre · nível 82</text>
   <rect x="296" y="340" width="228" height="8" rx="4" fill="#d0d7de"/>
-  <rect x="296" y="340" width="185" height="8" rx="4" fill="#0969da"/>
-  <text x="410" y="362" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 50.2</text>
+  <rect x="296" y="340" width="187" height="8" rx="4" fill="#0969da"/>
+  <text x="410" y="362" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#57606a">XP: 51.2</text>
 </svg>
